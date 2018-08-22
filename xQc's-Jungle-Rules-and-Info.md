@@ -59,6 +59,7 @@
  
 ## GENERAL INFO
 
+- Just because a certain rule isn't listed here, **doesn't mean it's allowed.** Just like mentioned above, *use common sense.*
 - xQc might skip if he feels like it.
 - Yes, the Staff **will** abuse their powers.
 - No, you don't get to complain.
