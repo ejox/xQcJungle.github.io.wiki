@@ -121,6 +121,29 @@ Enjoy your stay! :)
 
 ---
 
+### Bot Commands
+
+| Command | Arguments | Description |
+|:-------:|:---------:|:-----------:|
+| !8ball | (message) | Ask the bot a question. |
+| !rcs | — | links to RCS, the advised Extension for plug.dj. |
+| !cookie | (@user) | give a cookie to user. |
+| !dc | — | Checks if you have disconnected and lost your spot in the queue, then attempts to add you back. |
+| !eta | — | shows how long before you will reach the booth. |
+| !help | — | links to this wiki. |
+| !join | — | join the roulette if it's up. |
+| !leave | — | leave the roulette if you joined. |
+| !link | — | when the user is the DJ, give a link to the current song. |
+| !thor | — | user gets moved to position 1 in the queue **if they're worthy of Thor's hammer.** |
+| !twitch | — | links to xQc's Twitch. |
+| !youtube | — | links to xQc's Youtube. |
+| !mackygee | — | MrDestructoid Clap. |
+| !nightcore | — | Gives instructions on queuing a nightcore song. |
+| !emotes | — | Gives instructions on using emotes. |
+| !clap | — | Clap. |
+
+---
+
 [xQc's Twitch](https://twitch.tv/xqcow)
 
 [xQc's Youtube](https://www.youtube.com/channel/UCmDTrq0LNgPodDOFZiSbsww)
