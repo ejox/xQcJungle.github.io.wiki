@@ -14,13 +14,13 @@
 
 - [General Info](https://git.io/fN5eb#general-info)
 
-  ###### ⮟ Important Information
+###### ⮟ For New users
 
 - [What is DJ History?](https://git.io/fN5eb#what-is-dj-history)
 
-   ###### ⮟ For New users
-
 - [How can I DJ?](https://git.io/fN5eb#how-can-i-dj)
+
+- [RCS Extension](https://git.io/fN5eb#rcs-extension)
 
 -----
 
