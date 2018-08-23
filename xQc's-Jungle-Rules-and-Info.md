@@ -72,6 +72,13 @@ Enjoy your stay! :)
 # Important Information
 
 
+## _AFK rules_
+
+If you want to play a song you are required to show you're active at least once in 3 hours by typing anything in chat.
+If you join the queue at 50 there will be no problem even if you do nothing until position 1.
+
+This rule exists because people may forget their client was running and keep automatically joining the queue, which makes it unfair to people who are actually active.
+
 
  
 ## _What is DJ History?_
@@ -83,11 +90,6 @@ Enjoy your stay! :)
 ![example4](https://user-images.githubusercontent.com/42228478/43981303-f3139786-9cf9-11e8-81f4-776979bc35b4.png)
 
 - Do not play songs from history, except if it wasn't on stream the first time.
-
-## _AFK rules_
-
-If you want to play a song you are required to show you're active at least once in 3 hours by typing anything in chat. If you join the queue at 50 there will be no problem even if you do nothing until position 1.
-This rule exists because people may forget their client was running and keep automatically joining the queue, which makes it unfair to people who are actually active.
 
 
 ---
