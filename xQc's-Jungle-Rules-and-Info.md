@@ -10,6 +10,8 @@
 
 - [Songs](https://git.io/fN5eb#songs)
 
+- [Bot Commands](https://git.io/fN5eb#bot-commands)
+
 - [General Info](https://git.io/fN5eb#general-info)
 
   ###### ⮟ Important Information
@@ -32,28 +34,25 @@
 ## CHAT
 - No Self-promotion or promotion of other communities.
 - Do not spam.
-- **Be respectful/civil to others**.
-- Everyone has their own taste in music. You can express your opinion, but **do not do this in a hostile way.**
-- Don't beg for skip if you don't like a certain song. MEH and mute the song.
-- Keep religious/political views to **yourself.**
-- Avoid _unnecessarily_ tagging users.
+- Be respectful/civil to others.
+- Everyone has their own taste in music. You can express your opinion, but do not do this in a hostile way.
+- Don't ask for mods/DJs to skip. If you don't like the song you can press meh.
+- Keep religious/political views to yourself.
+- Avoid unnecessarily tagging users.
 
 
  
 ## SONGS
-- **ALL SONGS _MUST_ BE TOS FRIENDLY.** This means no racism, hate-speech or anything that is against Twitch's [Terms of Service.](https://www.twitch.tv/p/legal/terms-of-service/)
+- ALL SONGS _MUST_ BE TOS FRIENDLY. This means no racism, hate-speech or anything that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
 
-- Use common sense, it's actually **not that hard.**
+- Use common sense, it's actually not that hard.
 - No troll songs.
-- Play videos that can be classified as [Music.](https://en.wikipedia.org/wiki/Music) If not, the Staff will skip **if they feel like it.**
-- Any genre is allowed.
 - No Earrape.
-- Gachi is allowed.
 - NSFW/Illegal content is prohibited.
 - Time limit is _approximately 5:30._ Anything longer than this will most likely get skipped after the limit has been passed.
 - Do not play songs that are in the [DJ History.](https://git.io/fN5eb#what-is-dj-history)
-- Do not play mixes, _which in this case means **many songs** in **one** video._ (Not to confuse with mashups or remixes which are perfectly fine.)
-- **Do not** queue "The Killers - Enterlude and Exitlude" or "Station Earth - Cold Green Eyes" as they are reserved for the stream ending. These **will** get skipped.
+
+- Do not queue "The Killers - Enterlude and Exitlude" or "Station Earth - Cold Green Eyes" as they are reserved for the stream ending.
 
 
  
@@ -61,14 +60,12 @@
 
 - Just because a certain rule isn't listed here, **doesn't mean it's allowed.** Just like mentioned above, *use common sense.*
 - xQc might skip if he feels like it.
-- Yes, the Staff **will** abuse their powers.
-- No, you don't get to complain.
-- There aren't any specific punishments for certain actions. The Staff of the community use their own judgement skills to choose punishments for users who fail to obey the rules. 
-- You might not agree with how the Staff are doing their job, but arguing with the Staff in chat is **not** allowed. Having a friendly conversation is very much advised though. ;)
+- Y̶e̶s̶,̶ ̶t̶h̶e̶ ̶S̶t̶a̶f̶f̶ ̶w̶i̶l̶l̶ ̶a̶b̶u̶s̶e̶ ̶t̶h̶e̶i̶r̶ ̶p̶o̶w̶e̶r̶s̶.
+- Staff is always fair.
 
 
 
-However, feel free to tag any of the Staff members if you got any questions.
+Feel free to tag any of the Staff members if you have any questions or want to know if your song is allowed.
 Enjoy your stay! :)
 
 ---
@@ -86,13 +83,13 @@ Enjoy your stay! :)
 
 ![example4](https://user-images.githubusercontent.com/42228478/43981303-f3139786-9cf9-11e8-81f4-776979bc35b4.png)
 
-- The community Staff strive to skip all songs that are in the DJ History.
+- Do not play songs from history, except if it wasn't on stream the first time.
 
->Why?
+## _AFK rules_
 
-- Skipping songs that are in the DJ History keeps songs from being _**too**_ overplayed. If the same songs are played constantly, they will eventually become boring (or in some cases, annoying.)
+If you want to play a song you are required to show you're active at least once in 3 hours by typing anything in chat. If you join the queue at 50 there will be no problem even if you do nothing until position 1.
+This rule exists because people may forget their client was running and keep automatically joining the queue, which makes it unfair to people who are actually active.
 
-- This way, we all get to enjoy the same songs for a much longer time. :)
 
 ---
 
@@ -121,25 +118,35 @@ Enjoy your stay! :)
 
 ---
 
+## _RCS Extension_
+There are extensions for your browser that enhance several functions of the website, similar to what BTTV and FFZ do for Twitch. We recommend you use [RCS](https://rcs.radiant.dj) as it greatly enhances the usability of the website. For example:
+
+* Autojoin Can help you join the waitlist if you are having difficulties joining in.
+* See Twitch emotes. (For Chrome, using [Global Twitch Emotes](https://chrome.google.com/webstore/detail/global-twitch- emotes/pgniedifoejifjkndekolimjeclnokkb) is recommended)
+* -See our channel's very own channel theme!
+
+Get it [here](https://rcs.radiant.dj).
+---
+
 ### Bot Commands
 
 | Command | Arguments | Description |
 |:-------:|:---------:|:-----------:|
 | !8ball | (message) | Ask the bot a question. |
 | !rcs | — | links to RCS, the advised Extension for plug.dj. |
+| !commands | — | links to the bot commands |
 | !cookie | (@user) | give a cookie to user. |
-| !dc | — | Checks if you have disconnected and lost your spot in the queue, then attempts to add you back. |
-| !eta | — | shows how long before you will reach the booth. |
+| !dc |(@user) | Checks if you have disconnected and lost your spot in the queue, then adds you back. |
+| !eta | (@user) | shows how long before you will reach the booth. |
 | !help | — | links to this wiki. |
 | !join | — | join the roulette if it's up. |
 | !leave | — | leave the roulette if you joined. |
 | !link | — | when the user is the DJ, give a link to the current song. |
-| !thor | — | user gets moved to position 1 in the queue **if they're worthy of Thor's hammer.** |
 | !twitch | — | links to xQc's Twitch. |
 | !youtube | — | links to xQc's Youtube. |
 | !mackygee | — | MrDestructoid Clap. |
-| !nightcore | — | Gives instructions on queuing a nightcore song. |
-| !emotes | — | Gives instructions on using emotes. |
+| !nightcore | — | Gives instructions on queuing nightcore songs. |
+| !emotes | — | Gives instructions on Seeing emotes in plug.dj. |
 | !clap | — | Clap. |
 
 ---
