@@ -59,7 +59,7 @@
 
 - Just because a certain rule isn't listed here, **doesn't mean it's allowed.** Just like mentioned above, *use common sense.*
 - xQc might skip if he feels like it.
-- Y̶e̶s̶,̶ ̶t̶h̶e̶ ̶S̶t̶a̶f̶f̶ ̶w̶i̶l̶l̶ ̶a̶b̶u̶s̶e̶ ̶t̶h̶e̶i̶r̶ ̶p̶o̶w̶e̶r̶s̶.
+~~ - Yes, the staff will abuse their powers.~~
 - Staff is always fair.
 
 
