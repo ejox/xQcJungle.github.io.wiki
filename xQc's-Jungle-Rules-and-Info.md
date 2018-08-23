@@ -10,11 +10,12 @@
 
 - [Songs](https://git.io/fN5eb#songs)
 
+
+###### ⮟ Info
+
 - [Bot Commands](https://git.io/fN5eb#bot-commands)
 
 - [General Info](https://git.io/fN5eb#general-info)
-
-###### ⮟ For New users
 
 - [What is DJ History?](https://git.io/fN5eb#what-is-dj-history)
 
