@@ -1,5 +1,3 @@
- [xQc's Jungle plug.dj room](https://plug.dj/xqcs-stream)
-
 ## Quick Navigation
 
 - [[This Wiki](https://git.io/fN5eb)]
