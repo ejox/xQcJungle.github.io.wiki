@@ -4,24 +4,24 @@
 
 - [[This Wiki](https://git.io/fN5eb)]
 
-   ###### ⮟ Rules
+###### ⮟ Rules
 
-- [Chat](https://git.io/fN5eb#chat)
+   - [Chat](https://git.io/fN5eb#chat)
 
-- [Songs](https://git.io/fN5eb#songs)
+   - [Songs](https://git.io/fN5eb#songs)
 
 
 ###### ⮟ Info
 
-- [Bot Commands](https://git.io/fN5eb#bot-commands)
+   - [Bot Commands](https://git.io/fN5eb#bot-commands)
 
-- [General Info](https://git.io/fN5eb#general-info)
+   - [General Info](https://git.io/fN5eb#general-info)
 
-- [What is DJ History?](https://git.io/fN5eb#what-is-dj-history)
+   - [What is DJ History?](https://git.io/fN5eb#what-is-dj-history)
 
-- [How can I DJ?](https://git.io/fN5eb#how-can-i-dj)
+   - [How can I DJ?](https://git.io/fN5eb#how-can-i-dj)
 
-- [RCS Extension](https://git.io/fN5eb#rcs-extension)
+   - [RCS Extension](https://git.io/fN5eb#rcs-extension)
 
 -----
 
