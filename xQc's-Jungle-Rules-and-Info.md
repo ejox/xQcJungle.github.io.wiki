@@ -124,7 +124,6 @@ There are extensions for your browser that enhance several functions of the webs
 * Autojoin Can help you join the waitlist if you are having difficulties joining in.
 * See Twitch emotes. (For Chrome, using [Global Twitch Emotes](https://chrome.google.com/webstore/detail/global-twitch- emotes/pgniedifoejifjkndekolimjeclnokkb) is recommended)
 * -See our channel's very own channel theme!
-
 Get it [here](https://rcs.radiant.dj).
 ---
 
