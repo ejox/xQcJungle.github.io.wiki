@@ -69,7 +69,7 @@ Enjoy your stay! :)
 
 
  
-## GENERAL INFO
+## _GENERAL INFO_
 
 * xQc will skip whatever he wants.
 * <del> Yes, the staff will abuse their powers.</del>
