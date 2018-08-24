@@ -69,7 +69,7 @@ Enjoy your stay! :)
 
 
  
-## _GENERAL INFO_
+## _General Info_
 
 * xQc will skip whatever he wants.
 * <del> Yes, the staff will abuse their powers.</del>
@@ -77,7 +77,7 @@ Enjoy your stay! :)
 
 
  
-## _AFK rules_
+## _AFK Rules_
 
 If you want to play a song you are required to show you're active at least once in 3 hours by typing anything in chat.
 If you join the queue at 50 there will be no problem even if you do nothing until position 1.
