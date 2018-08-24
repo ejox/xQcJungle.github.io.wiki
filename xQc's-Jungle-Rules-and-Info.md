@@ -11,15 +11,17 @@
 
 ###### ⮟ Info
 
-   - [Bot Commands](https://git.io/fN5eb#bot-commands)
-
    - [General Info](https://git.io/fN5eb#general-info)
+
+   - [AFK Rules](https://git.io/fN5eb#afk-rules)
 
    - [What is DJ History?](https://git.io/fN5eb#what-is-dj-history)
 
    - [How can I DJ?](https://git.io/fN5eb#how-can-i-dj)
 
    - [RCS Extension](https://git.io/fN5eb#rcs-extension)
+
+   - [Bot Commands](https://git.io/fN5eb#bot-commands)
 
 -----
 
@@ -55,14 +57,7 @@
 
 
  
-## GENERAL INFO
-
 * Just because a certain rule isn't listed here, **doesn't mean it's allowed.** Just like mentioned above, *use common sense.*
-* xQc will skip whatever he wants.
-* <del> Yes, the staff will abuse their powers.</del>
-* Staff is always fair.
-
-
 
 Feel free to tag any of the Staff members if you have any questions or want to know if your song is allowed.
 Enjoy your stay! :)
@@ -72,6 +67,16 @@ Enjoy your stay! :)
 # Important Information
 
 
+
+ 
+## GENERAL INFO
+
+* xQc will skip whatever he wants.
+* <del> Yes, the staff will abuse their powers.</del>
+* Staff is always fair.
+
+
+ 
 ## _AFK rules_
 
 If you want to play a song you are required to show you're active at least once in 3 hours by typing anything in chat.
