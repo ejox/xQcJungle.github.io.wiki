@@ -32,13 +32,14 @@
 
 
  
-## CHAT
-*  No Self-promotion or promotion of other communities.
+## GENERAL
+- Use common sense, it's actually not that hard.
+* No Self-promotion or promotion of other communities.
+* Keep religious/political views to yourself.
 * Do not spam.
 * Be respectful/civil to others.
 * Everyone has their own taste in music. You can express your opinion, but do not do this in a hostile way.
 * Don't ask for mods/DJs to skip. If you don't like the song you can press meh.
-* Keep religious/political views to yourself.
 * Avoid unnecessarily tagging users.
 
 
@@ -46,11 +47,10 @@
 ## SONGS
 - ALL SONGS _MUST_ BE TOS FRIENDLY. This means no racism, hate-speech or anything that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
 
-- Use common sense, it's actually not that hard.
 - No troll songs.
 - No Earrape.
 - NSFW/Illegal content is prohibited.
-- Time limit is _approximately 5:30._ Anything longer than this will most likely get skipped after the limit has been passed.
+- Time limit is _approximately 5:30._ Anything longer than this will most likely get skipped after that.
 - Do not play songs that are in the [DJ History.](https://git.io/fN5eb#what-is-dj-history)
 
 - Do not queue "The Killers - Enterlude and Exitlude" or "Station Earth - Cold Green Eyes" as they are reserved for the stream ending.
