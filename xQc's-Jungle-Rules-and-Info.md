@@ -32,7 +32,7 @@
 
 
  
-## GENERAL
+## Chat
 - Use common sense, it's actually not that hard.
 * No Self-promotion or promotion of other communities.
 * Keep religious/political views to yourself.
@@ -44,7 +44,7 @@
 
 
  
-## SONGS
+## Songs
 - ALL SONGS _MUST_ BE TOS FRIENDLY. This means no racism, hate-speech or anything that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
 
 - No troll songs.
