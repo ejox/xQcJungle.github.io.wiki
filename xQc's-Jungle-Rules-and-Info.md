@@ -128,7 +128,7 @@ This rule exists because people may forget their client was running and keep aut
 There are extensions for your browser that enhance several functions of the website, similar to what BTTV and FFZ do for Twitch. We recommend you use [RCS](https://rcs.radiant.dj) as it greatly enhances the usability of the website. For example:
 
 * Autojoin Can help you join the waitlist if you are having difficulties joining in.
-* See Twitch emotes. (For Chrome, using [Global Twitch Emotes](https://chrome.google.com/webstore/detail/global-twitch- emotes/pgniedifoejifjkndekolimjeclnokkb) is recommended)
+* See Twitch emotes. (For Chrome, using [Global Twitch Emotes](https://chrome.google.com/webstore/detail/global-twitch-emotes/pgniedifoejifjkndekolimjeclnokkb) is recommended)
 * -See our channel's very own channel theme!
 Get it [here](https://rcs.radiant.dj).
 ---
