@@ -152,6 +152,7 @@ Get it [here](https://rcs.radiant.dj).
 | !mackygee | — | MrDestructoid Clap. |
 | !nightcore | — | Gives instructions on queuing nightcore songs. |
 | !emotes | — | Gives instructions on Seeing emotes in plug.dj. |
+| !thor | — | Test if you are worthy of the hammer. (use at own risk) |
 | !clap | — | Clap. |
 
 ---
