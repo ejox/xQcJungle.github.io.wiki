@@ -96,12 +96,12 @@ This rule exists because people may forget their client was running and keep aut
 
 - Do not play songs from history, except if it wasn't on stream the first time.
 
+- By Installing the [RCS Extension](https://git.io/fN5eb#rcs-extension)
+
 
 ---
 
 # For New users
-
-
 
  
 ## _How can I DJ?_
@@ -125,12 +125,27 @@ This rule exists because people may forget their client was running and keep aut
 ---
 
 ## _RCS Extension_
-There are extensions for your browser that enhance several functions of the website, similar to what BTTV and FFZ do for Twitch. We recommend you use [RCS](https://rcs.radiant.dj) as it greatly enhances the usability of the website. For example:
 
-* Autojoin Can help you join the waitlist if you are having difficulties joining in.
-* See Twitch emotes. (For Chrome, using [Global Twitch Emotes](https://chrome.google.com/webstore/detail/global-twitch-emotes/pgniedifoejifjkndekolimjeclnokkb) is recommended)
-* -See our channel's very own channel theme!
-Get it [here](https://rcs.radiant.dj).
+There are extensions for your browser that enhance several functions of the website, similar to what BTTV and FFZ do for Twitch. We recommend you use the RCS Extension as it greatly enhances the usability of the website. For example:
+
+* Autojoin Can help you join the Wait list if your fingers are tired from all that _"Join Wait List"_ spamming with no success however.
+* Get alerts when you're about to DJ.
+* Get notified if your song is in the [DJ History](https://git.io/fN5eb#what-is-dj-history) to avoid getting skipped.
+* See our Community's very own theme!
+* Get more Emotes by using :colons: (To only get Twitch emotes, using Global Twitch Emotes (GTE) is recommended.)
+
+Get it [here!](https://rcs.radiant.dj)
+
+## _GTE Extension_
+
+Global Twitch Emotes (GTE) is an Extension that lets you see Twitch, BTTV and FFZ emotes pretty much everywhere on the web. If your PC is slow, you might experience lagging on every site you visit, so be warned.
+
+Download:
+[CHROME](https://chrome.google.com/webstore/detail/global-twitch-emotes/pgniedifoejifjkndekolimjeclnokkb)
+[FIREFOX](https://addons.mozilla.org/fi/firefox/addon/globaltwitchemotes/)
+
+To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE settings.
+
 ---
 
 ### Bot Commands
