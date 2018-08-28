@@ -169,7 +169,8 @@ Our community has a Bot with useful (and not so useful) features. Here's all the
 | !cookie | (@user) | give a cookie to user. |
 | !dc |(@user) | Checks if you have disconnected and lost your spot in the queue, then adds you back. |
 | !eta | (@user) | shows how long before you will reach the booth. |
-| !help | — | links to this wiki. |
+| !rules | — | links to this wiki. |
+| !help | — | links to this wiki's "How can I DJ?" section. |
 | !join | — | join the roulette if it's up. |
 | !leave | — | leave the roulette if you joined. |
 | !link | — | when the user is the DJ, give a link to the current song. |
