@@ -38,12 +38,19 @@
  
 ## Chat
 * Use common sense, it's actually not that hard.
+
 * No Self-promotion or promotion of other communities.
+
 * Keep religious/political views to yourself.
+
 * Do not spam.
+
 * Be respectful/civil to others.
+
 * Everyone has their own taste in music. You can express your opinion, but do not do this in a hostile way.
+
 * Don't ask for mods/DJs to skip. If you don't like the song you can press meh.
+
 * Avoid unnecessarily tagging users.
 
 
