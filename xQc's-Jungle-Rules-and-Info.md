@@ -138,7 +138,7 @@ There are extensions for your browser that enhance several functions of the webs
 * See our Community's very own theme!
 * Get more Emotes by using :colons: (To only get Twitch emotes, using Global Twitch Emotes (GTE) is recommended.)
 
-Get it [here!](https://rcs.radiant.dj)
+###### Get RCS [here!](https://rcs.radiant.dj)
 
 ## _GTE Extension_
 
