@@ -130,7 +130,8 @@ Keep in mind, that the waitlist is capped at 50, so getting in the waitlist can 
 
 # Extensions & Bot
 
-###### There are extensions for your browser that enhance several functions of the website, similar to what BTTV and FFZ do for Twitch. 
+
+There are extensions for your browser that enhance several functions of the website, similar to what BTTV and FFZ do for Twitch. 
 
 ## _RCS Extension_
 
@@ -157,6 +158,8 @@ To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE se
 ---
 
 ### Bot Commands
+
+Our community has a Bot with useful (and not so useful) features. Here's all the commands grey users can use:
 
 | Command | Arguments | Description |
 |:-------:|:---------:|:-----------:|
