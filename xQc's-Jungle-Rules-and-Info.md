@@ -8,7 +8,7 @@
 
 * Keep religious/political views to yourself.
 
-* Do not spam.
+* Don't spam.
 
 * Be respectful/civil to others.
 
@@ -21,15 +21,14 @@
 
  
 ## Songs
-- All songs must be TOS friendly. This means no racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
+* All songs must be TOS friendly. This means no racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
 
-- No troll songs.
-- No Earrape.
-- NSFW/Illegal content is prohibited.
-- Time limit is _approximately 5:30._ Anything longer than this will most likely get skipped after that.
-- Do not play songs that are in the [DJ History.](https://git.io/fN5eb#what-is-dj-history)
-
-- Do not queue "The Killers - Enterlude and Exitlude" or "Station Earth - Cold Green Eyes" as they are reserved for the stream ending.
+* No troll songs.
+* No Earrape.
+* NSFW/Illegal content is prohibited.
+* Time limit is _approximately 5:30._ Anything longer than this will most likely get skipped after that.
+* Do not play songs that are in the [DJ History.](https://git.io/fN5eb#what-is-dj-history)
+* Do not queue "The Killers - Enterlude and Exitlude" or "Station Earth - Cold Green Eyes" as they are reserved for the stream ending.
 
 ---
 
