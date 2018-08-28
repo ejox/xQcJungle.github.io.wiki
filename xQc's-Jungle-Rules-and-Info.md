@@ -21,6 +21,8 @@
 
    - [RCS Extension](https://git.io/fN5eb#rcs-extension)
 
+   - [GTE Extension](https://git.io/fN5eb#gte-extension)
+
    - [Bot Commands](https://git.io/fN5eb#bot-commands)
 
 -----
