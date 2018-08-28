@@ -37,7 +37,7 @@
 
  
 ## Chat
-- Use common sense, it's actually not that hard.
+* Use common sense, it's actually not that hard.
 * No Self-promotion or promotion of other communities.
 * Keep religious/political views to yourself.
 * Do not spam.
