@@ -25,7 +25,7 @@
 * No troll songs.
 * No Earrape.
 * NSFW/Illegal content is prohibited.
-* Time limit is _approximately 5:30._ Anything longer than this will most likely get skipped after that.
+* Time limit is _approximately 5:30._ Anything longer than this will get skipped after that.
 * Do not play songs that are in the [DJ History.](https://git.io/fN5eb#what-is-dj-history)
 * Do not queue "The Killers - Enterlude and Exitlude" or "Station Earth - Cold Green Eyes" as they are reserved for the stream ending.
 
