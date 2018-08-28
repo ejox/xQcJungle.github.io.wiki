@@ -3,7 +3,7 @@
  
 ## Chat
 * Use common sense, it's actually not that hard.
-* No Promotion of anything.
+* No promotion.
 * Keep religious/political views to yourself.
 * Do not spam.
 * Be respectful/civil to others.
