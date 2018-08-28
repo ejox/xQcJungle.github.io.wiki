@@ -100,7 +100,7 @@ This rule exists because people may forget their client was running and keep aut
 
 - Do not play songs from history, except if it wasn't on stream the first time.
 
-- By Installing the [RCS Extension](https://git.io/fN5eb#rcs-extension)
+- By Installing the [RCS Extension](https://git.io/fN5eb#rcs-extension), you will be notified when your song is in the DJ History.
 
 
 ---
