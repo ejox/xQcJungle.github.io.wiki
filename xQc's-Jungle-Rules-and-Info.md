@@ -11,8 +11,6 @@
 * Don't ask for mods/DJs to skip. If you don't like the song you can press meh.
 * Avoid unnecessarily tagging users.
 
-
- 
 ## Songs
 * No racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
 * No troll songs.
