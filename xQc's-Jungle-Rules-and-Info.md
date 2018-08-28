@@ -136,6 +136,7 @@ Our community has a Bot with useful (and not so useful) features. Here's all the
 | !link | — | when the user is the DJ, give a link to the current song. |
 | !twitch | — | links to xQc's Twitch. |
 | !youtube | — | links to xQc's Youtube. |
+| !discord| — | links to xQc's Discord server. |
 | !mackygee | — | MrDestructoid Clap. |
 | !nightcore | — | Gives instructions on queuing nightcore songs. |
 | !emotes | — | Gives instructions on Seeing emotes in plug.dj. |
