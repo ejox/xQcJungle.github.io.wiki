@@ -144,9 +144,9 @@ Get it [here!](https://rcs.radiant.dj)
 
 Global Twitch Emotes (GTE) is an Extension that lets you see Twitch, BTTV and FFZ emotes pretty much everywhere on the web. If your PC is slow, you might experience lagging on every site you visit, so be warned.
 
-Download:
-[CHROME](https://chrome.google.com/webstore/detail/global-twitch-emotes/pgniedifoejifjkndekolimjeclnokkb)
-[FIREFOX](https://addons.mozilla.org/fi/firefox/addon/globaltwitchemotes/)
+###### Download:
+* [CHROME](https://chrome.google.com/webstore/detail/global-twitch-emotes/pgniedifoejifjkndekolimjeclnokkb)
+* [FIREFOX](https://addons.mozilla.org/fi/firefox/addon/globaltwitchemotes/)
 
 To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE settings.
 
