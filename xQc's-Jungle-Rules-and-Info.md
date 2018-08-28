@@ -68,18 +68,16 @@
 
 ---
 
-Just because a certain rule isn't listed here, **doesn't mean it's allowed.** Just like mentioned above, *use common sense.*
 
 Feel free to tag any of the Staff members if you have any questions or want to know if your song is allowed.
-Enjoy your stay! :)
+Enjoy your stay! 
 
 ---
+
 
 # Important Information
 
 
-
- 
 ## _General Info_
 
 * xQc will skip whatever he wants.
