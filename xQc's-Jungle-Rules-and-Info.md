@@ -21,7 +21,7 @@
 
  
 ## Songs
-- ALL SONGS _MUST_ BE TOS FRIENDLY. This means no racism, hate-speech or anything that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
+- All songs must be TOS friendly. This means no racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
 
 - No troll songs.
 - No Earrape.
