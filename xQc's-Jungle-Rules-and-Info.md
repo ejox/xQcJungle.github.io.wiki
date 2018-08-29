@@ -128,6 +128,7 @@ Our community has a Bot with useful (and not so useful) features. Here's all the
 | !commands | — | links to the bot commands |
 | !cookie | (@user) | give a cookie to user. |
 | !dc |(@user) | Checks if you have disconnected and lost your spot in the queue, then adds you back. |
+| !id | — | Displays the ID of a user (no prefix @).|
 | !eta | (@user) | shows how long before you will reach the booth. |
 | !rules | — | links to this wiki. |
 | !help | — | links to this wiki's "How can I DJ?" section. |
