@@ -128,7 +128,7 @@ Our community has a Bot with useful (and not so useful) features. Here's all the
 | !commands | — | links to the bot commands |
 | !cookie | (@user) | give a cookie to user. |
 | !dc |(@user) | Checks if you have disconnected and lost your spot in the queue, then adds you back. |
-| !id | — | Displays the ID of a user (no prefix @).|
+| !id | (user) | Displays the ID of a user (no prefix @).|
 | !eta | (@user) | shows how long before you will reach the booth. |
 | !rules | — | links to this wiki. |
 | !help | — | links to this wiki's "How can I DJ?" section. |
@@ -138,7 +138,7 @@ Our community has a Bot with useful (and not so useful) features. Here's all the
 | !twitch | — | links to xQc's Twitch. |
 | !youtube | — | links to xQc's Youtube. |
 | !discord| — | links to xQc's Discord server. |
-| !mackygee | — | MrDestructoid Clap. |
+| !mackygee | — | MrDestructoid  |
 | !nightcore | — | Gives instructions on queuing nightcore songs. |
 | !emotes | — | Gives instructions on Seeing emotes in plug.dj. |
 | !thor | — | Test if you are worthy of the hammer. (use at own risk) |
