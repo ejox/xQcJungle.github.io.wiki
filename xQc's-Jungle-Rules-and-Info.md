@@ -1,13 +1,3 @@
-<script type="text/javascript" src="./js/sticky-sidebar.js"></script>
-
-<script type="text/javascript">
-    var sidebar = new StickySidebar('#sidebar', {
-        containerSelector: '#main-content',
-        innerWrapperSelector: '.sidebar__inner',
-        topSpacing: 20,
-        bottomSpacing: 20
-    });
-</script>
 
 # xQc's Jungle Community Rules:
  
