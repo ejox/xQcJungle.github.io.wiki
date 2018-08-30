@@ -25,4 +25,4 @@
 
    - [GTE Extension](https://git.io/fN5eb#gte-extension)
 
-   - [Bot Commands](https://git.io/fN5eb#bot-commands)
+   - [Bot Commands](#bot-commands)
