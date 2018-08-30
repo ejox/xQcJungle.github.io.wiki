@@ -4,25 +4,25 @@
 
 ###### ⮟ Rules
 
-   - [Chat](https://git.io/fN5eb#chat)
+   - [Chat](#chat)
 
-   - [Songs](https://git.io/fN5eb#songs)
+   - [Songs](#songs)
 
 
 ###### ⮟ Info
 
-   - [General Info](https://git.io/fN5eb#general-info)
+   - [General Info](#general-info)
 
-   - [AFK Rules](https://git.io/fN5eb#afk-rules)
+   - [AFK Rules](#afk-rules)
 
-   - [What is DJ History?](https://git.io/fN5eb#what-is-dj-history)
+   - [What is DJ History?](#what-is-dj-history)
 
-   - [How can I DJ?](https://git.io/fN5eb#how-can-i-dj)
+   - [How can I DJ?](#how-can-i-dj)
 
 ###### ⮟ Extensions & Bot
 
-   - [RCS Extension](https://git.io/fN5eb#rcs-extension)
+   - [RCS Extension](b#rcs-extension)
 
-   - [GTE Extension](https://git.io/fN5eb#gte-extension)
+   - [GTE Extension](#gte-extension)
 
    - [Bot Commands](#bot-commands)
