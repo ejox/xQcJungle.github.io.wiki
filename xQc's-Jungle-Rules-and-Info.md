@@ -38,7 +38,7 @@ Enjoy your stay!
 
 * xQc will skip whatever he wants.
 * <del> Yes, the staff will abuse their powers.</del>
-* Staff is always fair.
+* Staff is <del>usually</del> always fair.
 
 
  
