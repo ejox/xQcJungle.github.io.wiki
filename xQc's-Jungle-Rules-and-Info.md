@@ -10,6 +10,7 @@
 * Everyone has their own taste in music. You can express your opinion, but do not do this in a hostile way.
 * Don't ask for mods/DJs to skip. If you don't like the song you can press meh.
 * Avoid unnecessarily tagging users.
+* Trash talking mods is not allowed.
 
 
 ## Songs
