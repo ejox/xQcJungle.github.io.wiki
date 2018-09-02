@@ -126,6 +126,7 @@ Our community has a Bot with useful (and not so useful) features. Here's all the
 |:-------:|:---------:|:-----------:|
 | !8ball | (message) | Ask the bot a question. |
 | !rcs | — | links to RCS, the advised Extension for plug.dj. |
+| !rdj | — | Explains the Resident DJ role on this channel. |
 | !commands | — | links to the bot commands |
 | !cookie | (@user) | give a cookie to user. |
 | !dc |(@user) | Checks if you have disconnected and lost your spot in the queue, then adds you back. |
