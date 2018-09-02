@@ -79,7 +79,9 @@ You can then use the search bar to search songs on Youtube and Soundcloud.
 
 After you find the song you want to play, add it on your playlist by pressing the [+] button and selecting (or creating) a playlist.
 
-The song on top of your playlist will play when it's your turn.
+You can activate your playlist by pressing the disk button next to the playlist name. Your activated playlist has a **purple** disk icon.
+
+The song on top of your activated playlist will play when it's your turn.
 
 You can have max 200 songs in a single playlist.
 
