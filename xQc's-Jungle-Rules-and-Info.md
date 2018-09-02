@@ -75,9 +75,11 @@ First, you need to create a playlist, and add a song on it. Playlists can be fou
 
 ![example1](https://user-images.githubusercontent.com/42228478/43980591-6f1ada04-9cf7-11e8-9cce-8ff096c45bb4.png)
 
-There will be instructions to proceed further, here's a screenshot of them
+You can then use the search bar to search songs on Youtube and Soundcloud.
 
-![instructions](https://user-images.githubusercontent.com/42228478/43980698-dd44c2f6-9cf7-11e8-97f8-9a6923d92be1.png)
+After you find the song you want to play, add it on your playlist by pressing the [+] button and selecting (or creating) a playlist.
+
+The song on top of your playlist will play when it's your turn.
 
 You can have max 200 songs in a single playlist.
 
@@ -85,7 +87,7 @@ After these steps have been completed, you can continue by joining the waitlist 
 
 ![example2](https://user-images.githubusercontent.com/42228478/43980985-cadaad82-9cf8-11e8-8ac1-98df72644e74.png)
 
-Keep in mind, that the waitlist is capped at 50, so getting in the waitlist can be tricky if it's full. Just keep clicking the button until you get in.
+Keep in mind, that the waitlist is capped at 50, so getting in the waitlist can be tricky if it's full. Just keep clicking the button until you get in, or install the [RCS Extension](https://git.io/fN5eb#rcs-extension).
 
 ---
 
@@ -108,7 +110,9 @@ We recommend you use the RCS Extension as it greatly enhances the usability of t
 
 ## _GTE Extension_
 
-Global Twitch Emotes (GTE) is an Extension that lets you see Twitch, BTTV and FFZ emotes pretty much everywhere on the web. If your PC is slow, you might experience lagging on every site you visit, so be warned.
+Global Twitch Emotes (GTE) is an Extension that lets you see Twitch, BTTV and FFZ emotes pretty much everywhere on the web. Depending on your PC, you might experience lagging on every site you visit, so be warned.
+
+GTE Has also been reported to cause lagging on twitch.tv.
 
 ###### Install Extension:
 * [CHROME](https://chrome.google.com/webstore/detail/global-twitch-emotes/pgniedifoejifjkndekolimjeclnokkb)
