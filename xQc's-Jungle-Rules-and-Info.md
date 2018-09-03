@@ -154,7 +154,7 @@ To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE se
 
 - Keep in mind that all the commands need to be written in correct caps for them to work.
 
-- Max dc time is 1 hour. This means that you can be disconnected for 1 hour before permanently losing your spot in the queue. 
+- Max dc time is 1 hour. This means that you can be disconnected for an hour before permanently losing your spot in the queue. 
 - If you leave the queue, you will lose your spot permanently. If you disconnect, you have 1 hour before losing your spot.
 
 ###### Users have a cooldown of 30 seconds on commands to keep the chat from getting too cluttered.
