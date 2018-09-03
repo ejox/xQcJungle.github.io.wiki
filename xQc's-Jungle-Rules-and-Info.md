@@ -44,7 +44,7 @@ Enjoy your stay!
  
 ## _AFK Rules_
 
-If you want to play a song you are required to show you're active at least once in 3 hours by typing anything in chat.
+If you want to play a song you are required to show you're active at least **once in 3 hours** by typing anything in chat.
 If you join the queue at 50 there will be no problem even if you do nothing until position 1.
 
 This rule exists because people may forget their client was running and keep automatically joining the queue, which makes it unfair to people who are actually active.
@@ -126,31 +126,39 @@ To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE se
 
 ### Bot Commands
 
-Our community has a Bot with useful (and not so useful) features. Here's all the commands grey users can use:
+###### Our community has a Bot with useful (and not so useful) features. Here's all the commands grey users can use:
 
 | Command | Arguments | Description |
 |:-------:|:---------:|:-----------:|
 | !8ball | (message) | Ask the bot a question. |
-| !rcs | — | links to RCS, the advised Extension for plug.dj. |
+| !rcs | — | Links to RCS, the advised Extension for plug.dj. |
 | !rdj | — | Explains the Resident DJ role on this channel. |
-| !commands | — | links to the bot commands |
-| !cookie | (@user) | give a cookie to user. |
-| !dc |(@user) | Checks if you have disconnected and lost your spot in the queue, then adds you back. |
+| !commands | — | Links to the bot commands |
+| !cookie | (@user) | Give a cookie to user. |
+| !dc |(@user) | Checks if you have disconnected and lost your spot in the queue, then tries to add you back. |
 | !id | (user) | Displays the ID of a user (no prefix @).|
-| !eta | (@user) | shows how long before you will reach the booth. |
-| !rules | — | links to this wiki. |
-| !help | — | links to this wiki's "How can I DJ?" section. |
-| !join | — | join the roulette if it's up. |
-| !leave | — | leave the roulette if you joined. |
-| !link | — | when the user is the DJ, give a link to the current song. |
-| !twitch | — | links to xQc's Twitch. |
-| !youtube | — | links to xQc's Youtube. |
-| !discord| — | links to xQc's Discord server. |
+| !eta | (@user) | Shows how long before you will reach the booth. |
+| !rules | — | Links to this wiki. |
+| !help | — | Links to this wiki's "How can I DJ?" section. |
+| !join | — | Join the roulette if it's up. |
+| !leave | — | Leave the roulette if you joined. |
+| !link | — | When the user is the DJ, give a link to the current song. |
+| !twitch | — | Links to xQc's Twitch. |
+| !youtube | — | Links to xQc's Youtube. |
+| !discord| — | Links to xQc's Discord server. |
 | !mackygee | — | MrDestructoid  |
 | !nightcore | — | Gives instructions on queuing nightcore songs. |
 | !emotes | — | Gives instructions on Seeing emotes in plug.dj. |
 | !thor | — | Test if you are worthy of the hammer. (use at own risk) |
 | !clap | — | Clap. |
+
+- Keep in mind that all the commands need to be written in correct caps for them to work.
+
+- Max dc time is 1 hour. This means that you can be disconnected for 1 hour before permanently losing your spot in the queue. 
+- If you leave the queue, you will lose your spot permanently. If you disconnect, you have 1 hour before losing your spot.
+
+###### Users have a cooldown of 30 seconds on commands to keep the chat from getting too cluttered.
+
 
 ---
 
