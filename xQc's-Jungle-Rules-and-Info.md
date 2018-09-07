@@ -75,7 +75,7 @@ First, you need to create a playlist, and add a song on it. Playlists can be fou
 
 ![example1](https://user-images.githubusercontent.com/42228478/43980591-6f1ada04-9cf7-11e8-9cce-8ff096c45bb4.png)
 
-You can then use the search bar to search songs on Youtube and Soundcloud.
+You can then use the search bar to search songs on YouTube and SoundCloud.
 
 After you find the song you want to play, add it on your playlist by pressing the [+] button and selecting (or creating) a playlist.
 
@@ -89,7 +89,7 @@ After these steps have been completed, you can continue by joining the waitlist 
 
 ![example2](https://user-images.githubusercontent.com/42228478/43980985-cadaad82-9cf8-11e8-8ac1-98df72644e74.png)
 
-Keep in mind, that the waitlist is capped at 50, so getting in the waitlist can be tricky if it's full. Just keep clicking the button until you get in, or install the [RCS Extension](https://git.io/fN5eb#rcs-extension).
+Keep in mind that the waitlist is capped at 50, so getting in the waitlist can be tricky if it's full. Just keep clicking the button until you get in, or install the [RCS Extension](https://git.io/fN5eb#rcs-extension).
 
 ---
 
