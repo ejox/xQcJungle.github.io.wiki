@@ -135,6 +135,8 @@ To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE se
 | !rdj | — | Explains the Resident DJ role on this channel. |
 | !commands | — | Links to the bot commands |
 | !cookie | (@user) | Give a cookie to user. |
+| !canada / !flag | — | OH, CANADA~ |
+| !pepepls / !pole | — | Time to dance.  |
 | !time | — | Find out the local time for xQc in LA. |
 | !dc |(@user) | Checks if you have disconnected and lost your spot in the queue, then tries to add you back. |
 | !id | (user) | Displays the ID of a user (no prefix @).|
@@ -149,7 +151,7 @@ To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE se
 | !discord| — | Links to xQc's Discord server. |
 | !mackygee | — | MrDestructoid  |
 | !nightcore | — | Gives instructions on queuing nightcore songs. |
-| !emotes | — | Gives instructions on Seeing emotes in plug.dj. |
+| !emotes | — | Gives instructions on seeing emotes in plug.dj. |
 | !thor | — | Test if you are worthy of the hammer. (use at own risk) |
 | !clap | — | Clap. |
 
