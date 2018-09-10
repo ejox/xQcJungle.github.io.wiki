@@ -140,7 +140,7 @@ To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE se
 | !pepepls / !pole | — | Time to dance.  |
 | !monkapls | — | monkaS |
 | !time | — | Find out the local time for xQc in LA. |
-| !dc |(@user) | Checks if you have disconnected and lost your spot in the queue, then tries to add you back. (don't rely on it though) |
+| !dc |(@user) | Checks if you have disconnected and lost your spot in the queue, then tries to add you back.  |
 | !id | (user) | Displays the ID of a user (no prefix @).|
 | !eta | (@user) | Shows _an estimate_ on how long before you will reach the DJ booth. |
 | !rules | — | Links to this wiki. |
@@ -159,8 +159,11 @@ To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE se
 
 - Keep in mind that all the commands need to be written in correct caps for them to work.
 
-- Max dc time is 1 hour. This means that you can be disconnected for an hour before permanently losing your spot in the queue. 
-- If you leave the queue, you will lose your spot permanently. If you disconnect, you have 1 hour before losing your spot.
+- ETA is your _**Estimated Time**_ of _**Arrival**_ to the DJ booth. _You can use !eta and the bot will give you your ETA._ Keep in mind, that this value is an **estimate** (as the name implies), so don't rely on it.
+
+- Max dc time is your ETA to the DJ booth. This means that you can be disconnected for (your !eta time) before permanently losing your spot in the queue. 
+
+- If you **leave** the queue, you will lose your spot permanently. This does not include **disconnecting**, which is a whole different thing.
 
 ###### Users have a cooldown of 30 seconds on commands to keep the chat from getting too cluttered.
 
