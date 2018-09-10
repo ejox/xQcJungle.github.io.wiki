@@ -137,8 +137,9 @@ To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE se
 | !cookie | (@user) | Give a cookie to user. |
 | !canada / !flag | — | OH, CANADA~ |
 | !pepepls / !pole | — | Time to dance.  |
+| !monkapls | — | monkaS |
 | !time | — | Find out the local time for xQc in LA. |
-| !dc |(@user) | Checks if you have disconnected and lost your spot in the queue, then tries to add you back. |
+| !dc |(@user) | Checks if you have disconnected and lost your spot in the queue, then tries to add you back. (don't rely on it though) |
 | !id | (user) | Displays the ID of a user (no prefix @).|
 | !eta | (@user) | Shows how long before you will reach the booth. |
 | !rules | — | Links to this wiki. |
