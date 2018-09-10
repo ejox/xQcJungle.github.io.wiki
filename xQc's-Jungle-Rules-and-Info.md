@@ -130,6 +130,7 @@ To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE se
 
 | Command | Arguments | Description |
 |:-------:|:---------:|:-----------:|
+| !plugdjmvp / !mvp | (@user) | Vote for the Plug DJ MVP! |
 | !8ball | (message) | Ask the bot a question. |
 | !rcs | — | Links to RCS, the advised Extension for plug.dj. |
 | !rdj | — | Explains the Resident DJ role on this channel. |
