@@ -142,7 +142,7 @@ To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE se
 | !time | — | Find out the local time for xQc in LA. |
 | !dc |(@user) | Checks if you have disconnected and lost your spot in the queue, then tries to add you back. (don't rely on it though) |
 | !id | (user) | Displays the ID of a user (no prefix @).|
-| !eta | (@user) | Shows how long before you will reach the booth. |
+| !eta | (@user) | Shows _an estimate_ on how long before you will reach the DJ booth. |
 | !rules | — | Links to this wiki. |
 | !help | — | Links to this wiki's "How can I DJ?" section. |
 | !join | — | Join the roulette if it's up. |
