@@ -3,6 +3,7 @@
  
 ## Chat
 * Use common sense, it's actually not that hard.
+* No racism or hate-speech etc.
 * No promotion.
 * Keep religious/political views to yourself.
 * Do not spam.
@@ -11,16 +12,18 @@
 * Everyone has their own taste in music. You can express your opinion, but do not do this in a hateful way.
 * Don't ask for mods/DJs to skip. If you don't like the song you can press meh.
 * Avoid unnecessarily tagging users.
-* Trash talking mods is not allowed.
+* Trash talking Staff is not allowed.
 
 
 ## Songs
+* Only songs from ***YouTube*** are allowed for now. Make sure your song has at least ***10K*** views, or it will be automatically skipped.
+* You can ask @staff to whitelist your song if it has less than 10K views.
 * No racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
 * No troll songs.
 * No Earrape.
 * NSFW/Illegal content is prohibited.
-* Time limit is _approximately 5:30._ Anything longer than this will get skipped after that.
-* Do not play songs that are in the [DJ History.](https://git.io/fN5eb#what-is-dj-history)
+* Time limit is _approximately 5:30._ If your song is too long, it might get skipped by the staff.
+* Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) off-stream.
 * Do not queue "The Killers - Enterlude and Exitlude" or "Station Earth - Cold Green Eyes" as they are reserved for the stream ending.
 
 ---
@@ -76,7 +79,7 @@ First, you need to create a playlist, and add a song on it. Playlists can be fou
 
 ![example1](https://user-images.githubusercontent.com/42228478/43980591-6f1ada04-9cf7-11e8-9cce-8ff096c45bb4.png)
 
-You can then use the search bar to search songs on YouTube and SoundCloud.
+You can then use the search bar to search songs on YouTube and SoundCloud. However, only songs from YouTube are allowed for now.
 
 After you find the song you want to play, add it on your playlist by pressing the [+] button and selecting (or creating) a playlist.
 
@@ -107,15 +110,14 @@ We recommend you use the RCS Extension as it greatly enhances the usability of t
 * Get alerts when you're about to DJ.
 * Get notified if your song is in the [DJ History](https://git.io/fN5eb#what-is-dj-history) to avoid getting skipped.
 * See our Community's very own theme!
-* Get more Emotes by using :colons: (To only get Twitch emotes, using Global Twitch Emotes (GTE) is recommended.)
+* RCS Emotes, and pretty much all Twitch Global, FFZ, BTTV and Subscriber Emotes. You can type these commands by using :colons:
+* A very few of these emotes might be scuffed. You can report a scuffed emote to the Community Staff.
 
 ###### Get RCS [here!](https://rcs.radiant.dj)
 
 ## _GTE Extension_
 
-Global Twitch Emotes (GTE) is an Extension that lets you see Twitch, BTTV and FFZ emotes pretty much everywhere on the web. Depending on your PC, you might experience lagging on every site you visit, so be warned.
-
-GTE Has also been reported to cause lagging on twitch.tv.
+Global Twitch Emotes (GTE) is an Extension that lets you see Twitch, BTTV and FFZ emotes pretty much ***everywhere*** on the web. Depending on your PC, you might experience lagging on every site you visit (including Twitch), so be warned.
 
 ###### Install Extension:
 * [CHROME](https://chrome.google.com/webstore/detail/global-twitch-emotes/pgniedifoejifjkndekolimjeclnokkb)
