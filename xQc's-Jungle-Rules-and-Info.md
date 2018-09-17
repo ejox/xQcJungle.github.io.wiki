@@ -16,7 +16,7 @@
 
 
 ## Songs
-* Only songs from ***YouTube*** are allowed for now. Make sure your song has at least ***10K*** views, or it will be automatically skipped.
+* Only songs from ***YouTube*** are allowed on stream for now. Make sure your song has at least ***10K*** views, or it will be automatically skipped.
 * You can ask @staff to whitelist your song if it has less than 10K views.
 * No racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
 * No troll songs.
