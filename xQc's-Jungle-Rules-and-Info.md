@@ -22,9 +22,9 @@
 * No troll songs.
 * No Earrape.
 * NSFW/Illegal content is prohibited.
-* Time limit is _approximately 5:30._ If your song is too long, it might get skipped by the staff.
+* Time limit is _approximately 5:30._ If your song is too long, it might get skipped by the staff after the limit has been passed.
 * Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) off-stream.
-* Do not queue "The Killers - Enterlude and Exitlude" or "Station Earth - Cold Green Eyes" as they are reserved for the stream ending.
+* Do not queue "The Killers - Enterlude and Exitlude" or "Station Earth - Cold Green Eyes" as they are reserved for the stream ending. These will get automatically skipped.
 
 ---
 
@@ -42,13 +42,13 @@ Enjoy your stay!
 
 * xQc will skip whatever he wants.
 * <del> Yes, the staff will abuse their powers.</del>
-* Staff is <del>usually</del> always fair.
+* Staff is <del>usually</del> ***always*** fair.
 
 
  
 ## _AFK Rules_
 
-If you want to play a song, you are required to show you're active at least **once in 3 hours** by typing anything in chat.
+If you want to play a song, you are required to show that you're active at least **once in 3 hours** by typing anything in chat.
 If you join the queue at 50 there will be no problem even if you do nothing until position 1.
 
 This rule exists because people may forget their client was running and keep automatically joining the queue, which makes it unfair to people who are actually active.
