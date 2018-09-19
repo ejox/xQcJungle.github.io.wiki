@@ -111,8 +111,9 @@ We recommend you use the RCS Extension as it greatly enhances the usability of t
 * Get alerts when you're about to DJ.
 * Get notified if your song is in the [DJ History](https://git.io/fN5eb#what-is-dj-history) to avoid getting skipped.
 * See our Community's very own theme!
-* RCS Emotes, and pretty much all Twitch Global, FFZ, BTTV and Subscriber Emotes. You can type these commands by using :colons:
+* RCS Emotes, and pretty much all Twitch Global, FFZ, BTTV and Subscriber Emotes. You can type these emotes by using :colons:
 * A very few of these emotes might be scuffed. You can report a scuffed emote to the Community Staff.
+* Useful shortcut commands for faster actions.
 
 ###### Get RCS [here!](https://rcs.radiant.dj)
 
