@@ -26,3 +26,6 @@
    - [GTE Extension](#gte-extension)
 
    - [Bot Commands](#bot-commands)
+
+   - [RCS Emotes](#custom-rcs-emotes)
+
