@@ -114,7 +114,7 @@ We recommend you use the RCS Extension as it greatly enhances the usability of t
 * RCS Emotes, and pretty much all Twitch Global, FFZ, BTTV and Subscriber Emotes. You can type these emotes by using :colons:
 * Useful shortcut commands for faster actions.
 
-###### _A very few of these emotes might be scuffed. You can report a scuffed emote to the Community Staff._
+###### _A very few of the emotes might be scuffed. You can report a scuffed emote to the Community Staff._
 
 ###### ***Get RCS [here!](https://rcs.radiant.dj)***
 
