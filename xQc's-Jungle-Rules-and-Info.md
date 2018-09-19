@@ -174,6 +174,48 @@ To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE se
 
 ---
 
+### Custom RCS Emotes
+
+###### xQc's Jungle has a number of custom emotes that you can use in chat, as long as you have the RCS extension installed (see above).  
+
+| Emote | Appearance |
+|:-----:|:----------:|
+| :housechamp: | ![](https://i.imgur.com/4sJyztO.png) |
+| :fuelsbadman: | ![](https://i.imgur.com/TcwRNa5.png) |
+| :xqcbrug: | ![](https://i.imgur.com/yadGfUz.png) |
+| :xqcshatter: | ![](https://i.imgur.com/Mftq9QM.gif) |
+| :monkainsane: | ![](https://i.imgur.com/fGS0mc4.gif) |
+| :epilepsy: | ![](https://i.imgur.com/Ir5Ru00.gif) |
+| :xqcdance: | ![](https://i.imgur.com/Txj7K3M.gif) |
+| :xqcdancefast: | ![](https://i.imgur.com/SqBAsWP.gif) |
+| :xqcdancefaster: | ![](https://i.imgur.com/mizMR5D.gif) |
+| :handsup: | ![](https://i.imgur.com/XfW7Pey.png) |
+| :4shrug: | ![](https://i.imgur.com/3rdaz7F.png) |
+| :ayaya: | ![](https://i.imgur.com/I3X9FOC.png) |
+| :5head: | ![](https://i.imgur.com/HDQWiFd.png) |
+| :5headw: | ![](https://i.imgur.com/PN6OaTX.png) |
+| :omegalul: | ![](https://i.imgur.com/a9BJrzW.png) |
+| :gachibass: | ![](https://i.imgur.com/Et4950e.png) |
+| :forsencd: | ![](https://i.imgur.com/PcyyXMI.png) |
+| :xqchyper1: | ![](https://i.imgur.com/Ui1x4IO.gif) |
+| :xqcrageshake: | ![](https://i.imgur.com/4XZD5au.gif) |
+| :xqcayaya: | ![](https://i.imgur.com/peNbd4A.png) |
+| :xqchyperg: | ![](https://i.imgur.com/BQenQHN.png) |
+| :peperip: | ![](https://i.imgur.com/ksZHJPN.png) |
+| :eshrug: | ![](https://i.imgur.com/gozlmdI.png) |
+| :omegalol: | ![](https://i.imgur.com/6Z6nZ0K.png) |
+| :feelswowman: | ![](https://i.imgur.com/n5n6YmZ.png) |
+| :robocop: | ![](https://i.imgur.com/MC4rEmQ.png) |
+| :xqchypern: | ![](https://i.imgur.com/O55DGOT.png) |
+| :5schnoze:| ![](https://i.imgur.com/cp24Zyp.png) |
+| :4house: | ![](https://i.imgur.com/C7AZs1O.png) |
+| :xqcbricked: | ![](https://i.imgur.com/22vRjCl.png) |
+| :xqchyperayaya: | ![](https://i.imgur.com/EAq7OOw.png) |
+
+- Ensure that the commands are written in colons as show in the above table.
+
+---
+
 [xQc's Twitch](https://twitch.tv/xqcow)
 
 [xQc's Youtube](https://www.youtube.com/channel/UCmDTrq0LNgPodDOFZiSbsww)
