@@ -216,7 +216,7 @@ To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE se
 | :feelswaytooamazingman: | ![](https://i.imgur.com/PFVtY8K.png) |
 | :xqchyperm: | ![](https://i.imgur.com/4SJo4vC.png) |
 | :xqchypert: | ![](https://i.imgur.com/b44eHIu.png) |
-
+| :xqcGasm: | ![](https://i.imgur.com/Zl1nxEK.png) |
 - Ensure that the emote names are typed between colons as shown in the table above.
 - Use common sense when typing emotes. Do not Over-Spam them as this can get you temporarily muted, if not banned.
 
