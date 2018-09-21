@@ -27,5 +27,5 @@
 
    - [Bot Commands](#bot-commands)
 
-   - [RCS Emotes](#custom-rcs-emotes)
+   - [RCS Emotes](#rcs-emotes)
 
