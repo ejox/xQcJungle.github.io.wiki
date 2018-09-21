@@ -21,7 +21,7 @@
 
 ###### ⮟ Extensions & Bot
 
-   - [RCS Extension](b#rcs-extension)
+   - [RCS Extension](#rcs-extension)
 
    - [GTE Extension](#gte-extension)
 
