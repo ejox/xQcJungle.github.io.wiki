@@ -19,13 +19,9 @@
 
    - [How can I DJ?](#how-can-i-dj)
 
-###### ⮟ Extensions & Bot
-
-   - [RCS Extension](#rcs-extension)
-
-   - [GTE Extension](#gte-extension)
+###### ⮟ Bot & RCS
 
    - [Bot Commands](#bot-commands)
 
-   - [RCS Emotes](#rcs-emotes)
+   - [RCS Extension](#rcs-extension)
 
