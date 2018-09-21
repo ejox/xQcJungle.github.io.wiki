@@ -116,19 +116,7 @@ We recommend you use the RCS Extension as it greatly enhances the usability of t
 
 And much more!
 
-###### _A very few of the emotes might be scuffed. You can report a scuffed emote to the Community Staff._
-
 ###### ***Get RCS [here!](https://rcs.radiant.dj)***
-
-## _GTE Extension_
-
-Global Twitch Emotes (GTE) is an Extension that lets you see Twitch, BTTV and FFZ emotes pretty much ***everywhere*** on the web. Depending on your PC, you might experience lagging on every site you visit (including Twitch), so be warned.
-
-###### Install Extension:
-* [CHROME](https://chrome.google.com/webstore/detail/global-twitch-emotes/pgniedifoejifjkndekolimjeclnokkb)
-* [FIREFOX](https://addons.mozilla.org/fi/firefox/addon/globaltwitchemotes/)
-
-To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE settings.
 
 ---
 
@@ -190,6 +178,8 @@ To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE se
 * You can type emotes using :colons:.
 * Sometimes the emotes don't show up in the emote suggestions. This doesn't necessarily mean that they won't work.
 * Some emotes need to be typed last in the message for them to work. Don't freak out if they won't work in the middle of the sentence.
+
+* _A very few of the emotes might be scuffed. You can report a scuffed emote to the Community Staff._
 
 * For a complete list of **_RCS_** emotes, visit [here](https://rcs.radiant.dj/emotes).
 * For a complete list of **_Twitch Subscriber_** emotes, visit [here](https://twitchemotes.com/sub/1).
