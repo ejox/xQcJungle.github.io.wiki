@@ -181,11 +181,11 @@ To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE se
 ### RCS Emotes
 
 * With the [RCS Extension](#rcs-extension), you get; 
-  - RCS Emotes,
-  - Twitch Global Emotes,
-  - BTTV Emotes,
-  - FFZ Emotes,
-  - All Twitch Subscriber Emotes.
+  - RCS Emotes
+  - Twitch Global Emotes
+  - BTTV Emotes
+  - FFZ Emotes
+  - All Twitch Subscriber Emotes
 
 * You can type emotes using :colons:.
 * Sometimes the emotes don't show up in the emote suggestions. This doesn't necessarily mean that they won't work.
