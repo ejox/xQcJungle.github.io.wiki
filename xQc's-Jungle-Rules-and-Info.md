@@ -107,12 +107,14 @@ There are extensions for your browser that enhance several functions of the webs
 
 We recommend you use the RCS Extension as it greatly enhances the usability of the website. For example:
 
-* Autojoin Can help you join the Wait list if your fingers are tired from all that _"Join Wait List"_ spamming with no success however.
-* Get alerts when you're about to DJ.
-* Get notified if your song is in the [DJ History](https://git.io/fN5eb#what-is-dj-history) to avoid getting skipped.
-* See our Community's very own theme!
-* RCS Emotes, and pretty much all Twitch Global, FFZ, BTTV and Subscriber Emotes. You can type these emotes by using :colons:
-* Useful shortcut commands for faster actions.
+* Autojoin Can help you join the Wait list if your fingers are tired from all that _"Join Wait List"_ spamming with no success however
+* Get alerts when you're about to DJ
+* Get notified if your song is in the [DJ History](#what-is-dj-history) to avoid getting skipped
+* See our Community's very own theme
+* More [Emotes](#rcs-emotes) using :colons:
+* Useful shortcut commands for faster actions
+
+And much more!
 
 ###### _A very few of the emotes might be scuffed. You can report a scuffed emote to the Community Staff._
 
@@ -176,9 +178,19 @@ To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE se
 
 ---
 
-### Custom RCS Emotes
+### RCS Emotes
 
-###### xQc's Jungle has a number of custom emotes that you can use in chat, as long as you have the RCS extension installed (see above).  
+With the [RCS Extension](#rcs-extension), you get; RCS Emotes, Twitch Global Emotes, BTTV Emotes FFZ Emotes and all Twitch Subscriber Emotes.
+
+* You can type emotes using :colons:.
+* Sometimes the emotes don't show up in the emote suggestions. This doesn't necessarily mean that they won't work.
+* Some emotes need to be typed last in the message for them to work. Don't freak out if they won't work in the middle of the sentence.
+
+* For a complete list of **_RCS_** emotes, visit [here](https://rcs.radiant.dj/emotes).
+* For a complete list of **_Twitch Subscriber_** emotes, visit [here](https://twitchemotes.com/sub/1).
+
+
+###### xQc's Jungle also has a number of custom emotes that you can use in chat, as long as you have RCS installed.
 
 | Emote | Appearance |
 |:-----:|:----------:|
@@ -191,34 +203,22 @@ To see BTTV & FFZ emotes from xQc's channel, you need to add xQcOW to the GTE se
 | :xqcdance: | ![](https://i.imgur.com/Txj7K3M.gif) |
 | :xqcdancefast: | ![](https://i.imgur.com/SqBAsWP.gif) |
 | :xqcdancefaster: | ![](https://i.imgur.com/mizMR5D.gif) |
-| :handsup: | ![](https://i.imgur.com/XfW7Pey.png) |
-| :4shrug: | ![](https://i.imgur.com/3rdaz7F.png) |
-| :ayaya: | ![](https://i.imgur.com/I3X9FOC.png) |
-| :5head: | ![](https://i.imgur.com/HDQWiFd.png) |
 | :5headw: | ![](https://i.imgur.com/PN6OaTX.png) |
-| :omegalul: | ![](https://i.imgur.com/a9BJrzW.png) |
-| :gachibass: | ![](https://i.imgur.com/Et4950e.png) |
-| :forsencd: | ![](https://i.imgur.com/PcyyXMI.png) |
-| :xqchyper1: | ![](https://i.imgur.com/Ui1x4IO.gif) |
+| :xqchyperl: | ![](https://i.imgur.com/Ui1x4IO.gif) |
 | :xqcrageshake: | ![](https://i.imgur.com/4XZD5au.gif) |
 | :xqcayaya: | ![](https://i.imgur.com/peNbd4A.png) |
 | :xqchyperg: | ![](https://i.imgur.com/BQenQHN.png) |
 | :peperip: | ![](https://i.imgur.com/ksZHJPN.png) |
-| :eshrug: | ![](https://i.imgur.com/gozlmdI.png) |
-| :omegalol: | ![](https://i.imgur.com/6Z6nZ0K.png) |
 | :feelswowman: | ![](https://i.imgur.com/n5n6YmZ.png) |
 | :robocop: | ![](https://i.imgur.com/MC4rEmQ.png) |
 | :xqchypern: | ![](https://i.imgur.com/O55DGOT.png) |
 | :5schnoze:| ![](https://i.imgur.com/cp24Zyp.png) |
-| :4house: | ![](https://i.imgur.com/C7AZs1O.png) |
 | :xqcbricked: | ![](https://i.imgur.com/22vRjCl.png) |
 | :xqchyperayaya: | ![](https://i.imgur.com/EAq7OOw.png) |
 | :feelswaytooamazingman: | ![](https://i.imgur.com/PFVtY8K.png) |
 | :xqchyperm: | ![](https://i.imgur.com/4SJo4vC.png) |
 | :xqchypert: | ![](https://i.imgur.com/b44eHIu.png) |
 | :xqcGasm: | ![](https://i.imgur.com/Zl1nxEK.png) |
-- Ensure that the emote names are typed between colons as shown in the table above.
-- Use common sense when typing emotes. Do not Over-Spam them as this can get you temporarily muted, if not banned.
 
 ---
 
