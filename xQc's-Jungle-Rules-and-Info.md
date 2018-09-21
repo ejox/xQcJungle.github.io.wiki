@@ -98,28 +98,6 @@ Keep in mind that the waitlist is capped at 50, so getting in the waitlist can b
 
 ---
 
-# Extensions & Bot
-
-
-There are extensions for your browser that enhance several functions of the website, similar to what BTTV and FFZ do for Twitch. 
-
-## _RCS Extension_
-
-We recommend you use the RCS Extension as it greatly enhances the usability of the website. For example:
-
-* Autojoin Can help you join the Wait list if your fingers are tired from all that _"Join Wait List"_ spamming with no success however
-* Get alerts when you're about to DJ
-* Get notified if your song is in the [DJ History](#what-is-dj-history) to avoid getting skipped
-* See our Community's very own theme
-* More [Emotes](#rcs-emotes) using :colons:
-* Useful shortcut commands for faster actions
-
-And much more!
-
-###### ***Get RCS [here!](https://rcs.radiant.dj)***
-
----
-
 ### Bot Commands
 
 ###### Our community has a Bot with useful (and not so useful) features. Here's all the commands grey users can use:
@@ -166,9 +144,24 @@ And much more!
 
 ---
 
-### RCS Emotes
+### _RCS Extension_
 
-* With the [RCS Extension](#rcs-extension), you get; 
+We recommend you use the RCS Extension as it greatly enhances the usability of the website. For example:
+
+* Autojoin Can help you join the Wait list if your fingers are tired from all that _"Join Wait List"_ spamming with no success however
+* Get alerts when you're about to DJ
+* Get notified if your song is in the [DJ History](#what-is-dj-history) to avoid getting skipped
+* See our Community's very own theme
+* More Emotes (see below)
+* Useful shortcut commands for faster actions
+
+And much more!
+
+###### ***Get RCS [here!](https://rcs.radiant.dj)***
+
+## RCS Emotes
+
+* With the [RCS Extension](#rcs-extension), you get 
   - RCS Emotes
   - Twitch Global Emotes
   - BTTV Emotes
