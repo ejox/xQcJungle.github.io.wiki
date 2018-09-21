@@ -98,9 +98,9 @@ Keep in mind that the waitlist is capped at 50, so getting in the waitlist can b
 
 ---
 
-### Bot Commands
+## Bot Commands
 
-###### Our community has a Bot with useful (and not so useful) features. Here's all the commands grey users can use:
+* Our community has a Bot with useful (and not so useful) features. Here's all the commands grey users can use:
 
 | Command | Arguments | Description |
 |:-------:|:---------:|:-----------:|
@@ -144,7 +144,7 @@ Keep in mind that the waitlist is capped at 50, so getting in the waitlist can b
 
 ---
 
-### _RCS Extension_
+## _RCS Extension_
 
 We recommend you use the RCS Extension as it greatly enhances the usability of the website. For example:
 
@@ -159,26 +159,28 @@ And much more!
 
 ###### ***Get RCS [here!](https://rcs.radiant.dj)***
 
-## RCS Emotes
+### RCS Emotes
 
-* With the [RCS Extension](#rcs-extension), you get 
+* With the RCS Extension, you get 
   - RCS Emotes
   - Twitch Global Emotes
   - BTTV Emotes
   - FFZ Emotes
   - All Twitch Subscriber Emotes
+  - Custom Community Emotes
 
 * You can type emotes using :colons:.
 * Sometimes the emotes don't show up in the emote suggestions. This doesn't necessarily mean that they won't work.
 * Some emotes need to be typed last in the message for them to work. Don't freak out if they won't work in the middle of the sentence.
 
-* _A very few of the emotes might be scuffed. You can report a scuffed emote to the Community Staff._
+* _A very few of the emotes might be scuffed (meaning that they don't work or are the wrong emote). You can report a scuffed emote to the Community Staff._
 
 * For a complete list of **_RCS_** emotes, visit [here](https://rcs.radiant.dj/emotes).
 * For a complete list of **_Twitch Subscriber_** emotes, visit [here](https://twitchemotes.com/sub/1).
 
+---
 
-###### xQc's Jungle also has a number of custom emotes that you can use in chat, as long as you have RCS installed.
+* xQc's Jungle also has a number of custom emotes that you can use in chat, as long as you have RCS installed.
 
 | Emote | Appearance |
 |:-----:|:----------:|
