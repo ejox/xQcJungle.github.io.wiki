@@ -209,6 +209,7 @@ _**[Get RCS [here!](https://rcs.radiant.dj)]**_
 | :xqchyperm: | ![](https://i.imgur.com/4SJo4vC.png) |
 | :xqchypert: | ![](https://i.imgur.com/b44eHIu.png) |
 | :xqcGasm: | ![](https://i.imgur.com/Zl1nxEK.png) |
+| :852head: | ![](https://i.imgur.com/xkKsXfN.png) |
 
 ---
 
