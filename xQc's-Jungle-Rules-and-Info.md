@@ -213,6 +213,7 @@ _**[Get RCS [here!](https://rcs.radiant.dj)]**_
 | :hypermonkaw: | ![](https://i.imgur.com/73XPjIv.png) |
 | :xqcgreeter: | ![](https://i.imgur.com/n8nUt2A.gif) |
 | :angelthumping: | ![](https://i.imgur.com/X1ibiRI.gif) |
+| :jebaiteds: | ![](https://i.imgur.com/zdDJGpz.gif) |
 
 ---
 
