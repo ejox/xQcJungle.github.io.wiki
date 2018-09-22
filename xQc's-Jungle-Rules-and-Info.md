@@ -210,6 +210,9 @@ _**[Get RCS [here!](https://rcs.radiant.dj)]**_
 | :xqchypert: | ![](https://i.imgur.com/b44eHIu.png) |
 | :xqcGasm: | ![](https://i.imgur.com/Zl1nxEK.png) |
 | :852head: | ![](https://i.imgur.com/xkKsXfN.png) |
+| :hypermonkaw: | ![](https://i.imgur.com/73XPjIv.png) |
+| :xqcgreeter: | ![](https://i.imgur.com/n8nUt2A.gif) |
+| :angelthumping: | ![](https://i.imgur.com/X1ibiRI.gif) |
 
 ---
 
