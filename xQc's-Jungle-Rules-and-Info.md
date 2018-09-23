@@ -214,6 +214,11 @@ _**[Get RCS [here!](https://rcs.radiant.dj)]**_
 | :xqcgreeter: | ![](https://i.imgur.com/n8nUt2A.gif) |
 | :angelthumping: | ![](https://i.imgur.com/X1ibiRI.gif) |
 | :jebaiteds: | ![](https://i.imgur.com/zdDJGpz.gif) |
+| :kapeek: | ![](https://i.imgur.com/3X3e4za.gif) |
+| :mangel: | ![](https://i.imgur.com/9Et10FN.gif) |
+| :widebass: | ![](https://i.imgur.com/PaLg3Et.gif) |
+| :tallbass: | ![](https://i.imgur.com/NS24Py7.gif) |
+| :cdrave: | ![](https://i.imgur.com/Um13Pqs.gif) |
 
 ---
 
