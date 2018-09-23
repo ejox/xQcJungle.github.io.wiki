@@ -25,7 +25,7 @@
 * NSFW/Illegal content is prohibited.
 * Time limit is _approximately 5:30._ If your song is too long, it might get skipped by the staff after the limit has been passed.
 * Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) off-stream.
-* Do not queue "The Killers - Enterlude and Exitlude" or "Station Earth - Cold Green Eyes" as they are reserved for the stream ending. These will get automatically skipped.
+* Do not queue "The Killers - Enterlude and Exitlude", "Station Earth - Cold Green Eyes" or "San Holo - Light" as they are reserved for the stream ending. These will get automatically skipped.
 
 ---
 
