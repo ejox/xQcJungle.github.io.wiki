@@ -17,8 +17,6 @@
 
 
 ## Songs
-* Only songs from ***YouTube*** are allowed ***on stream*** for now. Make sure your song has at least ***10K*** views, or it will be automatically skipped.
-* You can ask @staff to whitelist your song if it has less than 10K views.
 * No racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
 * No troll songs.
 * No Earrape.
@@ -27,8 +25,12 @@
 * Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) off-stream.
 * Do not queue "The Killers - Enterlude and Exitlude", "Station Earth - Cold Green Eyes" or "San Holo - Light" as they are reserved for the stream ending. These will get automatically skipped.
 
----
+## Streamer Mode
+* When xQc in the room, ***only songs from YouTube are allowed.***
+* Your song needs to have at least ***10K*** views or be on the whitelist. Otherwise it will be automatically skipped.
+* You can ask @staff to whitelist your song if it has less than 10K views.
 
+---
 
 Feel free to tag any of the Staff members if you have any questions or want to know if your song is allowed.
 Enjoy your stay! 
