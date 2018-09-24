@@ -8,6 +8,8 @@
 
    - [Songs](#songs)
 
+   - [Streamer Mode](#streamer-mode)
+
 
 ###### ⮟ Info
 
