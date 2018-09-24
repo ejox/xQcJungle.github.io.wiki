@@ -222,7 +222,7 @@ _**[Get RCS [here!](https://rcs.radiant.dj)]**_
 | :tallbass: | ![](https://i.imgur.com/NS24Py7.gif) |
 | :cdrave: | ![](https://i.imgur.com/Um13Pqs.gif) |
 | :pprave: | ![](https://i.imgur.com/LbUh2vZ.png) |
-| :cdtransparent: | ![](https://i.imgur.com/LbUh2vZ.png) |
+| :cdtransparent: | ![](https://i.imgur.com/778xPoB.png) |
 
 ---
 
