@@ -27,7 +27,7 @@
 
 ## Streamer Mode
 * When xQc in the room, ***only songs from YouTube are allowed.***
-* Your song needs to have at least ***10K*** views or be on the whitelist. Otherwise it will be automatically skipped.
+* Your song needs to have at least ***10K*** views or be on the ***whitelist.*** Otherwise it will be automatically skipped.
 * You can ask @staff to whitelist your song if it has less than 10K views.
 
 ---
