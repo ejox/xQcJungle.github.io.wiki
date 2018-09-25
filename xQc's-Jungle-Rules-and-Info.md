@@ -28,7 +28,7 @@
 ## Streamer Mode
 * When xQc is in the room, ***only songs from YouTube are allowed.***
 * Your song needs to have at least ***10K*** views or be on the ***whitelist.*** Otherwise it will be automatically skipped.
-* You can ask @staff to whitelist your song if it has less than 10K views.
+* To check if a song is already whitelisted use "!check <youtube link>". Make sure that the link doesn't contain a timestamp or playlist link or it will not work.
 
 ---
 
@@ -106,6 +106,7 @@ Keep in mind that the waitlist is capped at 50, so getting in the waitlist can b
 
 | Command | Arguments | Description |
 |:-------:|:---------:|:-----------:|
+| !check | <youtube link> | Check if a song is already whitelisted. If it needs whitelisting it will notify staff. It will also tell you if the song is blocked in any countries. Make sure that the link doesn't contain a timestamp or playlist link or it will not work. |
 | !plugdjmvp / !mvp | (@user) | Vote for the Plug DJ MVP! |
 | !8ball | (message) | Ask the bot a question. |
 | !rcs | — | Links to RCS, the advised Extension for plug.dj. |
