@@ -106,7 +106,7 @@ Keep in mind that the waitlist is capped at 50, so getting in the waitlist can b
 
 | Command | Arguments | Description |
 |:-------:|:---------:|:-----------:|
-| !check | <youtube link> | Check if a song is already whitelisted. If it needs whitelisting it will notify staff. It will also tell you if the song is blocked in any countries. Make sure that the link doesn't contain a timestamp or playlist link or it will not work. |
+| !check | <youtube link> | Use this to whitelist a song so it can be played on stream. It will also tell you if the song is blocked in any countries. Make sure that the link doesn't contain a timestamp or playlist link or it will not work. |
 | !plugdjmvp / !mvp | (@user) | Vote for the Plug DJ MVP! |
 | !8ball | (message) | Ask the bot a question. |
 | !rcs | — | Links to RCS, the advised Extension for plug.dj. |
