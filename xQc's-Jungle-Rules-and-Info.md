@@ -26,7 +26,7 @@
 * Do not queue "The Killers - Enterlude and Exitlude", "Station Earth - Cold Green Eyes" or "San Holo - Light" as they are reserved for the stream ending. These will get automatically skipped.
 
 ## Streamer Mode
-* When xQc in the room, ***only songs from YouTube are allowed.***
+* When xQc is in the room, ***only songs from YouTube are allowed.***
 * Your song needs to have at least ***10K*** views or be on the ***whitelist.*** Otherwise it will be automatically skipped.
 * You can ask @staff to whitelist your song if it has less than 10K views.
 
