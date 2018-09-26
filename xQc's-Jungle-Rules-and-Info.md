@@ -28,7 +28,7 @@
 ## Streamer Mode
 * When xQc is in the room, ***only songs from YouTube are allowed.***
 * Your song needs to have at least ***10K*** views or be on the ***whitelist.*** Otherwise it will be automatically skipped.
-* To check if a song is whitelisted, use ***"!check [youtube link]".*** Make sure that the link doesn't have a ***timestamp*** or that it's not a ***playlist link.*** Otherwise it won't work.
+* To check if a song is whitelisted, use ***"!check (link)".*** Make sure that the link doesn't have a ***timestamp*** or that it's not a ***playlist link.*** Otherwise it won't work.
   - Example:
     - **[✔]** https://www.youtube.com/watch?v=dQw4w9WgXcQ
     - **[✔]** https://youtu.be/dQw4w9WgXcQ
