@@ -22,7 +22,7 @@
 * No Earrape.
 * NSFW/Illegal content is prohibited.
 * Time limit is _approximately 5:30._ If your song is too long, it might get skipped by the staff after the limit has been passed.
-* Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) off-stream.
+* Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) off-stream. Even if a song is not in the History, use common sense and don't overplay.
 * Do not queue "The Killers - Enterlude and Exitlude", "Station Earth - Cold Green Eyes" or "San Holo - Light" as they are reserved for the stream ending. These will get automatically skipped.
 
 ## Streamer Mode
