@@ -32,11 +32,11 @@
   - Example:
     - **[✔]** https://www.youtube.com/watch?v=dQw4w9WgXcQ
     - **[✔]** https://youtu.be/dQw4w9WgXcQ
-    - **[𝐱]** https://www.youtube.com/watch?v=dQw4w9WgXcQ&feature=youtu.be&t=18s
-    - **[𝐱]** https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=PL2MI040U_GXq1L5JUxNOulWCyXn-7QyZK
+    - **[𝐗]** https://www.youtube.com/watch?v=dQw4w9WgXcQ&feature=youtu.be&t=18s
+    - **[𝐗]** https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=PL2MI040U_GXq1L5JUxNOulWCyXn-7QyZK
 
 * Links marked with a ✔ will work.
-* Links marked with a 𝐱 will ***NOT*** work.
+* Links marked with a **𝐗** will ***NOT*** work.
 
 ---
 
