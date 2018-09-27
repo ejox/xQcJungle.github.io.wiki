@@ -1,6 +1,4 @@
 ######
-
-# xQc's Jungle Community Rules:
  
 ## Chat
 * Use common sense, it's actually not that hard.
