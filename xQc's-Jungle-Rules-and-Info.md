@@ -1,5 +1,3 @@
-######
- 
 ## Chat
 * Use common sense, it's actually not that hard.
 * No racism or hate-speech etc.
