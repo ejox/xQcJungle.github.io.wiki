@@ -1,4 +1,4 @@
-###### _Yes, this is a lot of reading but we highly recommend you to read everything in addition to the rules, since this is pretty useful stuff and will make your experience a lot better!_
+######
 
 # xQc's Jungle Community Rules:
  
