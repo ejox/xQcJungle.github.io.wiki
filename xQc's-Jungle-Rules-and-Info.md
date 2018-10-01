@@ -186,7 +186,7 @@ _**[Get RCS [here!](https://rcs.radiant.dj)]**_
 
 ---
 
-* xQc's Jungle also has a number of custom emotes that you can use in chat, as long as you have RCS installed.
+* xQc's Jungle also has a number of Community Emotes that you can use in the chat, as long as you have RCS installed.
 
 | Emote | Appearance |
 |:-----:|:----------:|
