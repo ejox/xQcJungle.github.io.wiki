@@ -163,7 +163,7 @@ We recommend you use the RCS Extension as it greatly enhances the usability of t
 
 And much more!
 
-_**[Get RCS [here!](https://rcs.radiant.dj)]**_
+##[Get RCS [here!](https://rcs.radiant.dj)]
 
 ### RCS Emotes
 
