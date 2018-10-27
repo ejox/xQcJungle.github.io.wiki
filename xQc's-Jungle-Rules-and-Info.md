@@ -124,8 +124,6 @@ Keep in mind that the waitlist is capped at 50, so getting in the waitlist can b
 | !eta | (@user) | Shows _an estimate_ on how long before you will reach the DJ booth. |
 | !rules | — | Links to this wiki. |
 | !help | — | Links to this wiki's "How can I DJ?" section. |
-| !join | — | Join the roulette if it's up. |
-| !leave | — | Leave the roulette if you joined. |
 | !link | — | When the user is the DJ, give a link to the current song. |
 | !twitch | — | Links to xQc's Twitch. |
 | !youtube | — | Links to xQc's Youtube. |
@@ -133,7 +131,6 @@ Keep in mind that the waitlist is capped at 50, so getting in the waitlist can b
 | !mackygee | — | MrDestructoid  |
 | !nightcore | — | Gives instructions on queuing nightcore songs. |
 | !emotes | — | Gives instructions on seeing emotes in plug.dj. |
-| !thor | — | Test if you are worthy of the hammer. (use at own risk) |
 | !clap | — | Clap. |
 
 - Keep in mind that all the commands need to be written in correct caps for them to work.
