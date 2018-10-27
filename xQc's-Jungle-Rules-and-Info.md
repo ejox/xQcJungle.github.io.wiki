@@ -4,20 +4,19 @@
 * No promotion.
 * Keep religious/political views to yourself.
 * Do not spam.
-* Do not spam the Meh button.
 * Be respectful/civil to others.
 * Everyone has their own taste in music. You can express your opinion, but do not do this in a hateful way.
 * Don't ask for mods/DJs to skip. If you don't like the song you can press meh.
 * Avoid unnecessarily tagging users.
-
+* Do not spam the Meh button.
 
 ## Songs
 * No racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
-* No troll songs.
 * No Earrape.
+* No troll songs.
 * NSFW/Illegal content is prohibited.
 * Time limit is _approximately 5:30._ If your song is too long, it might get skipped by the staff after the limit has been passed.
-* Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) off-stream. Even if a song is not in the History, use common sense and don't overplay.
+* Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) off-stream. Even if a song is not in the History, please don't overplay.
 * Do not queue "The Killers - Enterlude and Exitlude", "Station Earth - Cold Green Eyes" or "San Holo - Light" as they are reserved for the stream ending. These will get automatically skipped.
 
 ## Streamer Mode
