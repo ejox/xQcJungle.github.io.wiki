@@ -161,7 +161,7 @@ And much more!
 
 ## [Get RCS [here!](https://rcs.radiant.dj)]
 
-After downloading and running RCS, you should see a settings tab in the top right.
+After installing and running RCS, you should see a settings tab in the top right.
 
 The button looks something like this ![](https://i.gyazo.com/26c3cc557e675fbcf402bc6ee3590215.png)
 
