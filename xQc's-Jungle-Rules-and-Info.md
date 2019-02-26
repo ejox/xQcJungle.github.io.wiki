@@ -62,13 +62,15 @@ This rule exists because people may forget their client was running and keep aut
  
 ## _What is DJ History?_
 
-- DJ History is a list of songs that have been played quite recently.
+- DJ History is a list of 50 recently played songs.
 
 - The DJ History can be found in the bottom right corner of the page. The button looks like this
 
 ![example4](https://user-images.githubusercontent.com/42228478/43981303-f3139786-9cf9-11e8-81f4-776979bc35b4.png)
 
-- Do not play songs from history, except if it wasn't on stream the first time.
+- Do not play songs that are in the DJ History off-stream.
+- For on-stream, you can play the song again if it wasn't on stream the first time.
+- Even if a song is not in the History, try not to overplay.
 
 - By Installing the [RCS Extension](https://git.io/fN5eb#rcs-extension), you will be notified when your song is in the DJ History.
 
