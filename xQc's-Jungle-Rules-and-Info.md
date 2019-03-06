@@ -186,7 +186,7 @@ After installing and running RCS, you should see an R icon in the top right.
 
 ---
 
-* xQc's Jungle also has a number of Community Emotes that you can use in the chat, as long as you have RCS installed.
+* xQc's Jungle also has a number of Community Emotes that you can use in the chat, as long as you have RCS installed. For example:
 
 | Emote | Appearance |
 |:-----:|:----------:|
