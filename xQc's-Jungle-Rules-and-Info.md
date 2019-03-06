@@ -176,7 +176,7 @@ After installing and running RCS, you should see an R icon in the top right.
   - Custom Community Emotes
 
 * You can type emotes using :colons:.
-* Sometimes the emotes don't show up in the emote suggestions. This doesn't necessarily mean that they won't work.
+* Sometimes users might experience lag when typing colons. This can be fixed by disabling "Chat Suggestions" in the styling category of the RCS extension's settings.
 * Some emotes need to be typed last in the message for them to work. Don't freak out if they won't work in the middle of the sentence.
 
 * _A very few of the emotes might be scuffed (meaning that they don't work or are the wrong emote). You can report a scuffed emote to the Community Staff._
