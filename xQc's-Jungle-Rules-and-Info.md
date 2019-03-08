@@ -195,7 +195,6 @@ After installing and running RCS, you should see an R icon in the top right.
 | :xqcbrug: | ![](https://i.imgur.com/yadGfUz.png) |
 | :xqcshatter: | ![](https://i.imgur.com/Mftq9QM.gif) |
 | :monkainsane: | ![](https://i.imgur.com/fGS0mc4.gif) |
-| :epilepsy: | ![](https://i.imgur.com/Ir5Ru00.gif) |
 | :xqcdance: | ![](https://i.imgur.com/Txj7K3M.gif) |
 | :xqcdancefast: | ![](https://i.imgur.com/SqBAsWP.gif) |
 | :xqcdancefaster: | ![](https://i.imgur.com/mizMR5D.gif) |
@@ -222,8 +221,6 @@ After installing and running RCS, you should see an R icon in the top right.
 | :jebaiteds: | ![](https://i.imgur.com/zdDJGpz.gif) |
 | :kapeek: | ![](https://i.imgur.com/3X3e4za.gif) |
 | :mangel: | ![](https://i.imgur.com/9Et10FN.gif) |
-| :widebass: | ![](https://i.imgur.com/PaLg3Et.gif) |
-| :tallbass: | ![](https://i.imgur.com/NS24Py7.gif) |
 | :cdrave: | ![](https://i.imgur.com/Um13Pqs.gif) |
 | :pprave: | ![](https://i.imgur.com/LbUh2vZ.png) |
 | :cdtransparent: | ![](https://i.imgur.com/778xPoB.png) |
