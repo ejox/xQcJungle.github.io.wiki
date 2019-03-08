@@ -182,7 +182,6 @@ After installing and running RCS, you should see an R icon in the top right.
 * _A very few of the emotes might be scuffed (meaning that they don't work or are the wrong emote). You can report a scuffed emote to the Community Mods simply by @:ing them._
 
 * For a complete list of **_RCS_** emotes, visit [here](https://rcs.radiant.dj/emotes).
-* For a complete list of **_Twitch Subscriber_** emotes, visit [here](https://twitchemotes.com/sub/1).
 
 ---
 
