@@ -8,7 +8,7 @@
 * Everyone has their own taste in music. You can express your opinion, but do not do this in a hateful way.
 * Don't ask for mods/DJs to skip. If you don't like the song you can press meh.
 * Avoid unnecessarily tagging users.
-* Do not spam the Meh button.
+* Do not spam the Meh button as this clutters some RCS users' chat.
 
 ## Songs
 * No racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
