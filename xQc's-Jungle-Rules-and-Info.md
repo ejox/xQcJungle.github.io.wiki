@@ -152,7 +152,7 @@ Keep in mind that the waitlist is capped at 50, so getting in the waitlist can b
 
 We recommend you use the RCS Extension as it greatly enhances the usability of the website. For example:
 
-* Autojoin Can help you join the Wait list if your fingers are tired from all that _"Join Wait List"_ spamming with no success however
+* Autojoin Can help you join the Wait list if your fingers are tired from all that _"Join Wait List"_ spamming with no success whatsoever
 * Get alerts when you're about to DJ
 * Get notified if your song is in the [DJ History](#what-is-dj-history) to avoid getting skipped
 * See our Community's very own theme
