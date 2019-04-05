@@ -12,7 +12,7 @@
 
 ## Songs
 * No racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
-* No Earrape.
+* No Earrape (this includes bass boosted songs)
 * No troll songs.
 * NSFW/Illegal content is prohibited.
 * Time limit is _approximately 5:30._ If your song is too long, it might get skipped by the staff after the limit has been passed.
