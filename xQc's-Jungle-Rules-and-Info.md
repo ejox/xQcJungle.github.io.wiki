@@ -100,13 +100,15 @@ After these steps have been completed, you can continue by joining the waitlist 
 
 ![example2](https://user-images.githubusercontent.com/42228478/43980985-cadaad82-9cf8-11e8-8ac1-98df72644e74.png)
 
-Keep in mind that the waitlist is capped at 50, so getting in the waitlist can be tricky if it's full. Just keep clicking the button until you get in, or install the [RCS Extension](https://git.io/fN5eb#rcs-extension).
+Keep in mind that the waitlist is capped at 50, so getting in the waitlist can be tricky if it's full. Just keep clicking the button until you get in.
 
 ---
 
 ## Bot Commands
 
-* Our community has a Bot with useful (and not so useful) features. Here's all the commands grey users can use:
+* Occasionally we have Manager staff in our room hosting the Jungle Bot. When the bot is present, you can use a lot of various different commands.
+
+* Here's all the commands grey users can use:
 
 | Command | Arguments | Description |
 |:-------:|:---------:|:-----------:|
@@ -152,7 +154,6 @@ Keep in mind that the waitlist is capped at 50, so getting in the waitlist can b
 
 We recommend you use the RCS Extension as it greatly enhances the usability of the website. For example:
 
-* Autojoin Can help you join the Wait list if your fingers are tired from all that _"Join Wait List"_ spamming with no success whatsoever
 * Get alerts when you're about to DJ
 * Get notified if your song is in the [DJ History](#what-is-dj-history) to avoid getting skipped
 * See our Community's very own theme
