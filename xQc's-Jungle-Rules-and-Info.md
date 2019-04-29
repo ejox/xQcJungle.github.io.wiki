@@ -19,6 +19,7 @@
 * Time limit is _approximately 5:30._ If your song is too long, it might get skipped by the staff after the limit has been passed.
 * Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) off-stream. Even if a song is not in the History, please don't overplay.
 * Do not queue "The Killers - Enterlude and Exitlude", "Station Earth - Cold Green Eyes" or "San Holo - Light" as they are reserved for the stream ending. These will get automatically skipped.
+* xQc isn't a fan of weeb/anime music. It might get played but don't be mad if he skips and/or permanently bans you :)
 
 ## Streamer Mode
 * When xQc is in the room, ***only songs from YouTube are allowed.***
