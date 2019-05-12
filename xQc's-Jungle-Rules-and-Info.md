@@ -8,15 +8,15 @@
 * Everyone has their own taste in music. You can express your opinion, but do not do this in a hateful way.
 * Don't ask for mods/DJs to skip. If you don't like the song you can press meh.
 * Avoid unnecessarily tagging users.
-* Do not spam the Meh button as this clutters some RCS users' chat.
+* Do not spam the vote button as this clutters some RCS users' chat.
 
 ## Songs
 * No racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
-* No Earrape (this includes all bass boosted songs)
+* No Earrape (this includes all overly bass boosted songs)
 * No troll songs.
 * NSFW/Illegal content is prohibited.
 * Mods are allowed to skip if the video isn't music.
-* Time limit is _approximately 5:30._ If your song is too long, it might get skipped by the staff after the limit has been passed.
+* Time limit is _around 6 minutes._ If your song is too long, it might get skipped by the staff after the limit has been passed.
 * Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) off-stream. Even if a song is not in the History, please don't overplay.
 * Do not queue "The Killers - Enterlude and Exitlude", "Station Earth - Cold Green Eyes" or "San Holo - Light" as they are reserved for the stream ending. These will get automatically skipped.
 * xQc will skip ***whatever*** he wants. xQc will ban ***whoever*** he wants. 
