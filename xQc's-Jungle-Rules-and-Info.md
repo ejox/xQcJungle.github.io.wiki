@@ -82,7 +82,7 @@ This rule exists because people may forget their client was running and keep aut
  
 ## _How can I DJ?_
 
-[Here is a short tutorial.](https://youtu.be/GzGifQ-BZzE)
+##[Here is a short tutorial.](https://youtu.be/GzGifQ-BZzE)
 
 Only songs from YouTube are allowed when Streamer Mode is enabled.
 
