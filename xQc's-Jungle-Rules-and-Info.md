@@ -58,7 +58,17 @@ If you join the queue at 50 there will be no problem even if you do nothing unti
 
 This rule exists because people may forget their client was running and keep automatically joining the queue, which makes it unfair to people who are actually active.
 
+## _Disconnecting and Losing your Spot_
 
+If you accidentally disconnect from the room and lose your spot, you can use the `!dc` command and the bot will try and add you back.
+
+You can stay disconnected until it would be your turn to play. This means that if you're at spot 50 (approx. 3 hour wait time until your turn), you can stay disconnected for 3 hours. You can find out your current wait time by typing ´!eta´. You can stay disconnected for [your ETA time] before permanently losing your spot in the queue. 
+
+* ***KEEP IN MIND*** that this value is an **estimate**, so don't rely on it.
+
+
+
+- If you **leave** the queue, you will lose your spot permanently. This does not include **disconnecting**, which is a whole different thing.
  
 ## _What is DJ History?_
 
@@ -96,26 +106,25 @@ This rule exists because people may forget their client was running and keep aut
 
 * Occasionally we have Manager staff in our room hosting the Jungle Bot. When the bot is present, you can use a lot of various different commands.
 
-* Here's all the commands grey users can use:
+* Here's a couple commands grey users can use:
 
 | Command | Arguments | Description |
 |:-------:|:---------:|:-----------:|
 | !check | <youtube link> | Use this to whitelist a song so it can be played on stream. It will also tell you if the song is blocked in any countries. |
-| !plugdjmvp / !mvp | (@user) | Vote for the Plug DJ MVP! |
+| !plugdjmvp / !mvp | @user | Vote for the Plug DJ MVP! |
 | !8ball | (message) | Ask the bot a question. |
-| !rcs | — | Links to RCS, the advised Extension for plug.dj. |
-| !rdj | — | Explains the Resident DJ role on this channel. |
+| !rcs | @user | Links to RCS, the advised Extension for plug.dj. |
 | !commands | — | Links to the bot commands |
-| !cookie | (@user) | Give a cookie to user. |
+| !cookie | @user | Give a cookie to user. |
 | !canada / !flag | — | OH, CANADA~ |
 | !pepepls / !pole | — | Time to dance.  |
 | !monkapls | — | monkaS |
 | !time | — | Find out the local time for xQc in LA. |
-| !dc |(@user) | Checks if you have disconnected and lost your spot in the queue, then tries to add you back.  |
-| !id | (user) | Displays the ID of a user (no prefix @).|
-| !eta | (@user) | Shows _an estimate_ on how long before you will reach the DJ booth. |
+| !dc | @user | Checks if you have disconnected and lost your spot in the queue, then tries to add you back.  |
+| !id | user | Displays the ID of a user (no prefix @).|
+| !eta | @user | Shows _an estimate_ on how long before you will reach the DJ booth. |
 | !rules | — | Links to this wiki. |
-| !help | — | Links to this wiki's "How can I DJ?" section. |
+| !help | @user | Links to this wiki's "How can I DJ?" section. |
 | !link | — | When the user is the DJ, give a link to the current song. |
 | !twitch | — | Links to xQc's Twitch. |
 | !youtube | — | Links to xQc's Youtube. |
@@ -124,14 +133,6 @@ This rule exists because people may forget their client was running and keep aut
 | !nightcore | — | Gives instructions on queuing nightcore songs. |
 | !emotes | — | Gives instructions on seeing emotes in plug.dj. |
 | !clap | — | Clap. |
-
-- Keep in mind that all the commands need to be written in correct caps for them to work.
-
-- ETA is your _**Estimated Time**_ of _**Arrival**_ to the DJ booth. _You can use !eta and the bot will give you your ETA._ Keep in mind, that this value is an **estimate** (as the name implies), so don't rely on it.
-
-- Max dc time is your ETA to the DJ booth. This means that you can be disconnected for (your !eta time) before permanently losing your spot in the queue. 
-
-- If you **leave** the queue, you will lose your spot permanently. This does not include **disconnecting**, which is a whole different thing.
 
 ###### Users have a cooldown of 30 seconds on commands to keep the chat from getting too cluttered.
 
