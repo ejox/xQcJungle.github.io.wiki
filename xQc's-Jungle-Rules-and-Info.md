@@ -84,13 +84,11 @@ This rule exists because people may forget their client was running and keep aut
 
 [Here is a short tutorial.](https://youtu.be/GzGifQ-BZzE)
 
-Only songs from YouTube are allowed when Streamer Mode is enabled.
+* Only songs from YouTube are allowed when Streamer Mode is enabled.
 
-After you find the song you want to play, add it on your playlist by pressing the [+] button and selecting (or creating) a playlist.
+* You can activate your playlist by pressing the disk button next to the playlist name.
 
-You can activate your playlist by pressing the disk button next to the playlist name.
-
-Keep in mind that the waitlist is capped at 50, so getting in the waitlist can be tricky if it's full. Just keep clicking the button until you get in.
+* Keep in mind that the waitlist is capped at 50, so getting in the waitlist can be tricky if it's full. Just keep clicking the button until you get in.
 
 ---
 
