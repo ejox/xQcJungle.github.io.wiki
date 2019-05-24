@@ -104,21 +104,15 @@ You can stay disconnected until it would be your turn to play. This means that i
 
 ## Bot Commands
 
-* Occasionally we have Manager staff in our room hosting the Jungle Bot. When the bot is present, you can use a lot of various different commands.
+* Occasionally we have Manager staff in our room hosting the Jungle Bot. When the bot is present, you can use a plenty of useful (and not so useful) commands.
 
-* Here's a couple commands grey users can use:
+* Here's a few commands grey users can use:
 
 | Command | Arguments | Description |
 |:-------:|:---------:|:-----------:|
 | !check | <youtube link> | Use this to whitelist a song so it can be played on stream. It will also tell you if the song is blocked in any countries. |
 | !plugdjmvp / !mvp | @user | Vote for the Plug DJ MVP! |
-| !8ball | (message) | Ask the bot a question. |
 | !rcs | @user | Links to RCS, the advised Extension for plug.dj. |
-| !commands | — | Links to the bot commands |
-| !cookie | @user | Give a cookie to user. |
-| !canada / !flag | — | OH, CANADA~ |
-| !pepepls / !pole | — | Time to dance.  |
-| !monkapls | — | monkaS |
 | !time | — | Find out the local time for xQc in LA. |
 | !dc | @user | Checks if you have disconnected and lost your spot in the queue, then tries to add you back.  |
 | !id | user | Displays the ID of a user (no prefix @).|
@@ -129,13 +123,16 @@ You can stay disconnected until it would be your turn to play. This means that i
 | !twitch | — | Links to xQc's Twitch. |
 | !youtube | — | Links to xQc's Youtube. |
 | !discord| — | Links to xQc's Discord server. |
-| !mackygee | — | MrDestructoid  |
+| !8ball | (message) | Ask the bot a question and get a random answer. |
+| !cookie | @user | Give a cookie to user. |
+| !canada / !flag | — | OH, CANADA~ |
+| !pepepls / !pole | — | Time to dance.  |
+| !monkapls | — | monkaS |
+| !mackygee | — | MrDestructoid |
 | !nightcore | — | Gives instructions on queuing nightcore songs. |
 | !emotes | — | Gives instructions on seeing emotes in plug.dj. |
+| !jojo | — | Gives instructions on queuing jojo songs. |
 | !clap | — | Clap. |
-
-###### Users have a cooldown of 30 seconds on commands to keep the chat from getting too cluttered.
-
 
 ---
 
