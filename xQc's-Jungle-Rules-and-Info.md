@@ -1,8 +1,9 @@
 ## Chat
 * Use common sense, it's actually not that hard.
 * No racism or hate-speech etc.
+* ***DO NOT*** in any situation, use racial or other slurs that can be considered offensive, no matter what your race, religion or sexual orientation is.
 * No promotion.
-* Keep religious/political views to yourself.
+* Keep all religious/political views to yourself.
 * Do not spam.
 * Be respectful/civil to others.
 * Everyone has their own taste in music. You can express your opinion, but do not do this in a hateful way.
@@ -19,7 +20,9 @@
 * Time limit is _around 6 minutes._ If your song is too long, it might get skipped by the staff after the limit has been passed.
 * Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) off-stream. Even if a song is not in the History, please don't overplay.
 * Do not queue "The Killers - Enterlude and Exitlude", "Station Earth - Cold Green Eyes" or "San Holo - Light" as they are reserved for the stream ending. These will get automatically skipped.
-* xQc will skip ***whatever*** he wants. xQc will ban ***whoever*** he wants. 
+* xQc will skip ***whatever*** he wants. xQc will ban ***whoever*** he wants.
+
+* ***Breaking any of the rules mentioned above will most often result in a Temporary or permanent ban or mute.***
 
 ## Streamer Mode
 * When xQc is in the room, ***only songs from YouTube are allowed.***
