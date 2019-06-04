@@ -146,6 +146,7 @@ We recommend you use the RCS Extension as it greatly enhances the usability of t
 * Get alerts when you're about to DJ
 * Get notified if your song is in the [DJ History](#what-is-dj-history) to avoid getting skipped
 * See our Community's very own theme
+* Automatically join the queue with Autojoin
 * More Emotes (see below)
 * Useful shortcut commands for faster actions
 
