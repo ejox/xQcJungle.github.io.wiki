@@ -168,9 +168,8 @@ After installing and running RCS, you should see an R icon in the top right.
 
 * You can type emotes using :colons:.
 * Sometimes users might experience lag when typing colons. This can be fixed by disabling "Chat Suggestions" in the styling category of the RCS extension's settings.
-* Some emotes need to be typed last in the message for them to work. Don't freak out if they won't work in the middle of the sentence.
 
-* _A very few of the emotes might be scuffed (meaning that they don't work or are the wrong emote). You can report a scuffed emote to the Community Mods simply by @:ing them._
+* _A very few of the emotes might be scuffed (meaning that they don't work or are the wrong emote). You can report a scuffed emote to ๖ۣۣۜۜζᏋȷσ𝓍ツ simply by @:ing him (aka. me :) )._
 
 * For a complete list of **_RCS_** emotes, visit [here](https://rcs.radiant.dj/emotes).
 
