@@ -67,11 +67,7 @@ This rule exists because people may forget their client was running and keep aut
 
 If you accidentally disconnect from the room and lose your spot, you can use the `!dc` command and the bot will try and add you back.
 
-You can stay disconnected until it would be your turn to play. This means that if you're at spot 50 (approx. 3 hour wait time until your turn), you can stay disconnected for 3 hours. You can find out your current wait time by typing ´!eta´. You can stay disconnected for [your ETA time] before permanently losing your spot in the queue. 
-
-* ***KEEP IN MIND*** that this value is an **estimate**, so don't rely on it.
-
-
+You can stay disconnected for an hour. However, if your spot comes up when you're disconnected, you will lose your spot.
 
 - If you **leave** the queue, you will <del>most likely</del> lose your spot permanently. This does not include **disconnecting**, which is a whole different thing.
  
