@@ -80,10 +80,10 @@ You can stay disconnected for an hour. However, if your spot comes up when you'r
 ![example4](https://user-images.githubusercontent.com/42228478/43981303-f3139786-9cf9-11e8-81f4-776979bc35b4.png)
 
 - Do not play songs that are in the DJ History off-stream.
-- For on-stream, you can play the song again if it wasn't on stream the first time.
+- For on-stream, 'History Skipping' will be enabled after 3 hours of xQc Live time.
 - Even if a song is not in the History, try not to overplay.
 
-- By Installing the [RCS Extension](https://git.io/fN5eb#rcs-extension), you will be notified when your song is in the DJ History.
+- By Installing the [RCS Extension](https://git.io/fN5eb#rcs-extension), you will be notified when your song is in the DJ History and this way you can avoid getting skipped.
  
 ## _How can I DJ?_
 
