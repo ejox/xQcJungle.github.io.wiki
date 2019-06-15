@@ -11,19 +11,18 @@
    - [Streamer Mode](#streamer-mode)
 
 
-###### ⮟ Info
+###### ⮟ Important Information
 
-   - [General Info](#general-info)
+   - [Staff Info](#staff-info)
 
    - [AFK Rules](#afk-rules)
+
+   - [Disconnecting and Losing your Spot](#disconnecting-and-losing-your-spot)
 
    - [What is DJ History?](#what-is-dj-history)
 
    - [How can I DJ?](#how-can-i-dj)
 
-###### ⮟ Bot & RCS
-
-   - [Bot Commands](#bot-commands)
-
    - [RCS Extension](#rcs-extension)
 
+   - [Bot Commands](#bot-commands)
