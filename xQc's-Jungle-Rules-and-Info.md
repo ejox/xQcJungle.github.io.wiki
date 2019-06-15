@@ -22,7 +22,7 @@
 * Do not queue "The Killers - Enterlude and Exitlude", "Station Earth - Cold Green Eyes" or "San Holo - Light" as they are reserved for the stream ending. These will get automatically skipped.
 * xQc will skip ***whatever*** he wants. xQc will ban ***whoever*** he wants.
 
-* ***Breaking any of the rules mentioned above will most often result in a Temporary or permanent ban or mute.***
+* ***Breaking any of the rules mentioned above will most often result in a Temporary or Permanent ban or mute.***
 
 ## Streamer Mode
 * When xQc is in the room, ***only songs from YouTube are allowed.***
@@ -45,7 +45,9 @@ Enjoy your stay!
 ---
 
 
+
 # Important Information
+
 
 
 ## _Staff Info_
@@ -71,7 +73,7 @@ You can stay disconnected until it would be your turn to play. This means that i
 
 
 
-- If you **leave** the queue, you will lose your spot permanently. This does not include **disconnecting**, which is a whole different thing.
+- If you **leave** the queue, you will <del>most likely</del> lose your spot permanently. This does not include **disconnecting**, which is a whole different thing.
  
 ## _What is DJ History?_
 
@@ -86,12 +88,6 @@ You can stay disconnected until it would be your turn to play. This means that i
 - Even if a song is not in the History, try not to overplay.
 
 - By Installing the [RCS Extension](https://git.io/fN5eb#rcs-extension), you will be notified when your song is in the DJ History.
-
-
----
-
-# For New users
-
  
 ## _How can I DJ?_
 
@@ -102,40 +98,6 @@ You can stay disconnected until it would be your turn to play. This means that i
 * You can activate your playlist by pressing the disk button next to the playlist name.
 
 * Keep in mind that the waitlist is capped at 50, so getting in the waitlist can be tricky if it's full. Just keep clicking the button until you get in.
-
----
-
-## Bot Commands
-
-* Occasionally we have Manager staff in our room hosting the Jungle Bot. When the bot is present, you can use a plenty of useful (and not so useful) commands.
-
-* Here's a few commands grey users can use:
-
-| Command | Arguments | Description |
-|:-------:|:---------:|:-----------:|
-| !check | <youtube link> | Use this to whitelist a song so it can be played on stream. It will also tell you if the song is blocked in any countries. |
-| !plugdjmvp / !mvp | @user | Vote for the Plug DJ MVP! |
-| !rcs | @user | Links to RCS, the advised Extension for plug.dj. |
-| !time | — | Find out the local time for xQc in LA. |
-| !dc | @user | Checks if you have disconnected and lost your spot in the queue, then tries to add you back.  |
-| !id | user | Displays the ID of a user (no prefix @).|
-| !eta | @user | Shows _an estimate_ on how long before you will reach the DJ booth. |
-| !rules | — | Links to this wiki. |
-| !help | @user | Links to this wiki's "How can I DJ?" section. |
-| !link | — | When the user is the DJ, give a link to the current song. |
-| !twitch | — | Links to xQc's Twitch. |
-| !youtube | — | Links to xQc's Youtube. |
-| !discord| — | Links to xQc's Discord server. |
-| !8ball | (message) | Ask the bot a question and get a random answer. |
-| !cookie | @user | Give a cookie to user. |
-| !canada / !flag | — | OH, CANADA~ |
-| !pepepls / !pole | — | Time to dance.  |
-| !monkapls | — | monkaS |
-| !mackygee | — | MrDestructoid |
-| !nightcore | — | Gives instructions on queuing nightcore songs. |
-| !emotes | — | Gives instructions on seeing emotes in plug.dj. |
-| !jojo | — | Gives instructions on queuing jojo songs. |
-| !clap | — | Clap. |
 
 ---
 
@@ -156,20 +118,23 @@ And much more!
 
 After installing and running RCS, you should see an R icon in the top right.
 
-### RCS Emotes
+### _RCS Emotes_
 
 * With the RCS Extension, you get 
   - RCS Emotes
   - Twitch Global Emotes
   - BTTV Emotes
   - FFZ Emotes
-  - All Twitch Subscriber Emotes
+  - ALL Twitch Subscriber Emotes
   - Custom Community Emotes
 
 * You can type emotes using :colons:.
-* Sometimes users might experience lag when typing colons. This can be fixed by disabling "Chat Suggestions" in the styling category of the RCS extension's settings.
+* Sometimes users might experience lag when typing colons. This can be fixed by enabling Advanced Settings (all the way down in the RCS settings), and then disabling "Chat Suggestions" in the styling category of the RCS extension's settings.
 
 * _A very few of the emotes might be scuffed (meaning that they don't work or are the wrong emote). You can report a scuffed emote to ๖ۣۣۜۜζᏋȷσ𝓍ツ simply by @:ing him (aka. me :) )._
+
+* "How do I @ your name? LULW"
+* Right Click :)
 
 * For a complete list of **_RCS_** emotes, visit [here](https://rcs.radiant.dj/emotes).
 
@@ -213,6 +178,40 @@ After installing and running RCS, you should see an R icon in the top right.
 | :cdrave: | ![](https://i.imgur.com/Um13Pqs.gif) |
 | :pprave: | ![](https://i.imgur.com/LbUh2vZ.png) |
 | :cdtransparent: | ![](https://i.imgur.com/778xPoB.png) |
+
+---
+
+## _Bot Commands_
+
+* Occasionally we have Manager staff in our room hosting the Jungle Bot. When the bot is present, you can use a plenty of useful (and not so useful) commands.
+
+* Here's a few commands grey users can use:
+
+| Command | Arguments | Description |
+|:-------:|:---------:|:-----------:|
+| !check | <youtube link> | Use this to whitelist a song so it can be played on stream. It will also tell you if the song is blocked in any countries. |
+| !plugdjmvp / !mvp | @user | Vote for the Plug DJ MVP! |
+| !rcs | @user | Links to RCS, the advised Extension for plug.dj. |
+| !time | — | Find out the local time for xQc in LA. |
+| !dc | @user | Checks if you have disconnected and lost your spot in the queue, then tries to add you back.  |
+| !id | user | Displays the ID of a user (no prefix @).|
+| !eta | @user | Shows _an estimate_ on how long before you will reach the DJ booth. |
+| !rules | — | Links to this wiki. |
+| !help | @user | Links to this wiki's "How can I DJ?" section. |
+| !link | — | When the user is the DJ, give a link to the current song. |
+| !twitch | — | Links to xQc's Twitch. |
+| !youtube | — | Links to xQc's Youtube. |
+| !discord| — | Links to xQc's Discord server. |
+| !8ball | (message) | Ask the bot a question and get a random answer. |
+| !cookie | @user | Give a cookie to user. |
+| !canada / !flag | — | OH, CANADA~ |
+| !pepepls / !pole | — | Time to dance.  |
+| !monkapls | — | monkaS |
+| !mackygee | — | MrDestructoid |
+| !nightcore | — | Gives instructions on queuing nightcore songs. |
+| !emotes | — | Gives instructions on seeing emotes in plug.dj. |
+| !jojo | — | Gives instructions on queuing jojo songs. |
+| !clap | — | Clap. |
 
 ---
 
