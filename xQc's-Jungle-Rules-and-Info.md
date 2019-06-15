@@ -95,8 +95,6 @@ You can stay disconnected for an hour. However, if your spot comes up when you'r
 
 * Keep in mind that the waitlist is capped at 50, so getting in the waitlist can be tricky if it's full. Just keep clicking the button until you get in.
 
----
-
 ## _RCS Extension_
 
 We recommend you use the RCS Extension as it greatly enhances the usability of the website. For example:
@@ -133,8 +131,6 @@ After installing and running RCS, you should see an R icon in the top right.
 * Right Click :)
 
 * For a complete list of **_RCS_** emotes, visit [here](https://rcs.radiant.dj/emotes).
-
----
 
 * xQc's Jungle also has a number of Community Emotes that you can use in the chat, as long as you have RCS installed. For example:
 
@@ -174,8 +170,6 @@ After installing and running RCS, you should see an R icon in the top right.
 | :cdrave: | ![](https://i.imgur.com/Um13Pqs.gif) |
 | :pprave: | ![](https://i.imgur.com/LbUh2vZ.png) |
 | :cdtransparent: | ![](https://i.imgur.com/778xPoB.png) |
-
----
 
 ## _Bot Commands_
 
