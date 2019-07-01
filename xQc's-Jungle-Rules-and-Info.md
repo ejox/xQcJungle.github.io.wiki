@@ -5,7 +5,7 @@
 * No promotion.
 * Keep all religious/political views to yourself.
 * Do not spam.
-* Be respectful/civil to others.
+* Be respectful/civil to others. Take arguments to DMs, not the plug.dj chat.
 * Everyone has their own taste in music. You can express your opinion, but do not do this in a hateful way.
 * Don't ask for mods/DJs to skip. If you don't like the song you can press meh.
 * Avoid unnecessarily tagging users.
