@@ -17,7 +17,7 @@
 * No troll songs.
 * NSFW/Illegal content is prohibited.
 * Mods are allowed to skip if the video isn't music.
-* Time limit is _around 6 minutes._ If your song is too long, it might get skipped by the staff after the limit has been passed.
+* Time limit is _around 6 minutes_ **on stream.** Absolute limit is *10 minutes.* However, if your song is longer than 6 minutes, the staff might skip your song.
 * Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) off-stream. Even if a song is not in the History, please don't overplay.
 * Do not queue "The Killers - Enterlude and Exitlude", "Station Earth - Cold Green Eyes" or "San Holo - Light" as they are reserved for the stream ending. These will get automatically skipped.
 * xQc will skip ***whatever*** he wants. xQc will ban ***whoever*** he wants.
