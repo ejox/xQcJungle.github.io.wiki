@@ -12,15 +12,16 @@
 * Do not spam the vote button as this clutters some RCS users' chat.
 
 ## Songs
-* No racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
+* No racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/). Playing a TOS song most often results in a permanent ban.
 * No Earrape (this includes all overly bass boosted songs)
 * No troll songs.
 * NSFW/Illegal content is prohibited.
 * Mods are allowed to skip if the video isn't music.
 * Time limit is _around 6 minutes_ **on stream.** Absolute limit is *10 minutes.* However, if your song is longer than 6 minutes, the staff might skip your song.
-* Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) off-stream. Even if a song is not in the History, please don't overplay.
+* Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) on-stream, after xQc has been live for 3 hours. Otherwise you'll be automatically skipped.
 * Do not queue "The Killers - Enterlude and Exitlude", "Station Earth - Cold Green Eyes" or "San Holo - Light" as they are reserved for the stream ending. These will get automatically skipped.
 * xQc will skip ***whatever*** he wants. xQc will ban ***whoever*** he wants.
+* No multi-accounting.
 
 * ***Breaking any of the rules mentioned above will most often result in a Temporary or Permanent ban or mute.***
 
@@ -83,7 +84,7 @@ You can stay disconnected for an hour. However, if your spot comes up when you'r
 - For on-stream, 'History Skipping' will be enabled after 3 hours of xQc Live time.
 - Even if a song is not in the History, try not to overplay.
 
-- By Installing the [RCS Extension](https://git.io/fN5eb#rcs-extension), you will be notified when your song is in the DJ History and this way you can avoid getting skipped.
+- By Installing the [RCS Extension](https://git.io/fN5eb#rcs-extension), you will be notified when your song is in the DJ History and you can avoid getting skipped.
  
 ## _How can I DJ?_
 
