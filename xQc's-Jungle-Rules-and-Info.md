@@ -1,7 +1,7 @@
 ## Chat
 * Use common sense, it's actually not that hard.
 * No racism or hate-speech etc.
-* ***DO NOT*** in any situation, use racial or other slurs that can be considered offensive, no matter what your race, religion or sexual orientation is.
+* ***DO NOT*** in any situation, use racial or other slurs that can be considered offensive, no matter what your race, religion or sexual orientation is. (Except retard, as it is not against Twitch's TOS (yet))
 * No promotion.
 * Keep all religious/political views to yourself.
 * Do not spam.
