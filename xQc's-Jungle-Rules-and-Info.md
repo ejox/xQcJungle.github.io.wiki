@@ -1,7 +1,7 @@
 ## Chat
 * Use common sense, it's actually not that hard.
-* No racism etc.
-* ***DO NOT*** in any situation, use racial or other slurs that can be considered offensive, no matter what your race, religion or sexual orientation is. (Except retard, as it is not against Twitch's TOS (yet))
+* No racism or hate-speech etc.
+* Do not use any slurs that are a bannable offense according to Twitch's TOS. (Not even any "soft" versions of them. This is bannable also on Plug.DJ)
 * No promotion.
 * Keep all religious/political views to yourself.
 * Do not spam.
