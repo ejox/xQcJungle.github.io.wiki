@@ -174,38 +174,6 @@ After installing and running RCS, you should see an R icon in the top right.
 | :pprave: | ![](https://i.imgur.com/LbUh2vZ.png) |
 | :cdtransparent: | ![](https://i.imgur.com/778xPoB.png) |
 
-## _Bot Commands_
-
-* Occasionally we have Manager staff in our room hosting the Jungle Bot. When the bot is present, you can use a plenty of useful (and not so useful) commands.
-
-* Here's a few commands grey users can use:
-
-| Command | Arguments | Description |
-|:-------:|:---------:|:-----------:|
-| !check | <youtube link> | Use this to whitelist a song so it can be played on stream. It will also tell you if the song is blocked in any countries. |
-| !plugdjmvp / !mvp | @user | Vote for the Plug DJ MVP! |
-| !rcs | @user | Links to RCS, the advised Extension for plug.dj. |
-| !time | — | Find out the local time for xQc in LA. |
-| !dc | @user | Checks if you have disconnected and lost your spot in the queue, then tries to add you back.  |
-| !id | user | Displays the ID of a user (no prefix @).|
-| !eta | @user | Shows _an estimate_ on how long before you will reach the DJ booth. |
-| !rules | — | Links to this wiki. |
-| !help | @user | Links to this wiki's "How can I DJ?" section. |
-| !link | — | When the user is the DJ, give a link to the current song. |
-| !twitch | — | Links to xQc's Twitch. |
-| !youtube | — | Links to xQc's Youtube. |
-| !discord| — | Links to xQc's Discord server. |
-| !8ball | (message) | Ask the bot a question and get a random answer. |
-| !cookie | @user | Give a cookie to user. |
-| !canada / !flag | — | OH, CANADA~ |
-| !pepepls / !pole | — | Time to dance.  |
-| !monkapls | — | monkaS |
-| !mackygee | — | MrDestructoid |
-| !nightcore | — | Gives instructions on queuing nightcore songs. |
-| !emotes | — | Gives instructions on seeing emotes in plug.dj. |
-| !jojo | — | Gives instructions on queuing jojo songs. |
-| !clap | — | Clap. |
-
 ---
 
 [xQc's Twitch](https://twitch.tv/xqcow)
