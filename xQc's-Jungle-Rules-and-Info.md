@@ -109,6 +109,8 @@ We recommend you use the RCS Extension as it greatly enhances the usability of t
 
 And much more!
 
+[(Feature list here)](https://rcs.radiant.dj/features)
+
 ## [Get RCS [here!](https://rcs.radiant.dj)]
 
 If you use Chrome, use this extension https://chrome.google.com/webstore/detail/radiant-community-extensi/gfffnbhinkdleedlodeeodpaipoeonoa
