@@ -113,7 +113,7 @@ And much more!
 
 ## [Get RCS [here!](https://rcs.radiant.dj)]
 
-If you use Chrome, use this extension https://chrome.google.com/webstore/detail/radiant-community-extensi/gfffnbhinkdleedlodeeodpaipoeonoa
+If you use Chrome, use [this](https://chrome.google.com/webstore/detail/radiant-community-extensi/gfffnbhinkdleedlodeeodpaipoeonoa) extension 
 
 After installing and running RCS, you should see an R icon in the top right.
 
