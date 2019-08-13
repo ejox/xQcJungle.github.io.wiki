@@ -111,7 +111,7 @@ And much more!
 
 [(Feature list here)](https://rcs.radiant.dj/features)
 
-## [Get RCS [here!](https://rcs.radiant.dj)]
+##[Click here to get RCS](https://rcs.radiant.dj)
 
 If you use Chrome, use [this](https://chrome.google.com/webstore/detail/radiant-community-extensi/gfffnbhinkdleedlodeeodpaipoeonoa) extension 
 
