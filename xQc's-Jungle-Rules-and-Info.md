@@ -111,9 +111,7 @@ And much more!
 
 [(Feature list here)](https://rcs.radiant.dj/features)
 
-##[Click here to get RCS](https://rcs.radiant.dj)
-
-If you use Chrome, use [this](https://chrome.google.com/webstore/detail/radiant-community-extensi/gfffnbhinkdleedlodeeodpaipoeonoa) extension 
+## [Click here to get RCS.](https://rcs.radiant.dj) If you use Chrome, use [this](https://chrome.google.com/webstore/detail/radiant-community-extensi/gfffnbhinkdleedlodeeodpaipoeonoa) extension instead.
 
 After installing and running RCS, you should see an R icon in the top right.
 
