@@ -13,10 +13,11 @@
 
 ## Songs
 * No racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/). Playing a TOS song most often results in a permanent ban.
-* No Earrape (this includes all overly bass boosted songs)
+* No Earrape
 * No troll songs.
 * NSFW/Illegal content is prohibited.
 * Mods are allowed to skip if the video isn't music.
+* Mods are also allowed to skip if the audio is bass boosted.
 * Time limit is _around 6 minutes_ **on stream.** Absolute limit is *10 minutes.* However, if your song is longer than 6 minutes, the staff might skip your song.
 * Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) on-stream, after xQc has been live for 3 hours. Otherwise you'll be automatically skipped.
 * Do not queue "The Killers - Enterlude and Exitlude", "Station Earth - Cold Green Eyes" or "San Holo - Light" as they are reserved for the stream ending. These will get automatically skipped.
@@ -74,14 +75,9 @@ You can stay disconnected for an hour. However, if your spot comes up when you'r
  
 ## _What is DJ History?_
 
-- DJ History is a list of 50 recently played songs.
+- DJ History is a list of last played songs.
 
-- The DJ History can be found in the bottom right corner of the page. The button looks like this
-
-![example4](https://user-images.githubusercontent.com/42228478/43981303-f3139786-9cf9-11e8-81f4-776979bc35b4.png)
-
-- Do not play songs that are in the DJ History off-stream.
-- For on-stream, 'History Skipping' will be enabled after 3 hours of xQc Live time.
+- Do not play songs that are in the DJ History.
 - Even if a song is not in the History, try not to overplay.
 
 - By Installing the [RCS Extension](https://git.io/fN5eb#rcs-extension), you will be notified when your song is in the DJ History and you can avoid getting skipped.
