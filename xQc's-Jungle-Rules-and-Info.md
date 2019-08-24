@@ -21,7 +21,6 @@
 * Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) on-stream, after xQc has been live for 3 hours. Otherwise you'll be automatically skipped.
 * Do not queue "The Killers - Enterlude and Exitlude", "Station Earth - Cold Green Eyes" or "San Holo - Light" as they are reserved for the stream ending. These will get automatically skipped.
 * xQc will skip ***whatever*** he wants. xQc will ban ***whoever*** he wants.
-* No multi-accounting.
 
 * ***Breaking any of the rules mentioned above will most often result in a Temporary or Permanent ban or mute.***
 
