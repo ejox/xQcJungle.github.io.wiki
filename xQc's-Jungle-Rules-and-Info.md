@@ -12,17 +12,15 @@
 * Do not spam the vote button as this clutters some RCS users' chat.
 
 ## Songs
-* No racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/). Playing a TOS song most often results in a permanent ban.
+* No racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
 * No Earrape.
-* No overly bassboosted songs, Very loud hardstyle and other electronic stuff that a normal person wouldn't classify as music.
+* No overly bassboosted music, Very high decibel hardstyle or other electronic stuff that doesn't really qualify as music (judgement at discretion of mods, feel free to ask whether your song is allowed)
 * No troll songs.
-* NSFW/Illegal content is prohibited.
+* Nothing NSFW which would bring trouble if shown on stream.
 * Time limit is _around 6 minutes_ **on stream.** Absolute limit is *10 minutes.* However, if your song is longer than 6 minutes, the staff might skip your song.
 * Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) on-stream, after xQc has been live for 3 hours. Otherwise you'll be automatically skipped.
 * Do not queue "The Killers - Enterlude and Exitlude", "Station Earth - Cold Green Eyes" or "San Holo - Light" as they are reserved for the stream ending. These will get automatically skipped.
-* xQc will skip ***whatever*** he wants. xQc will ban ***whoever*** he wants.
-
-* ***Breaking any of the rules mentioned above will most often result in a Temporary or Permanent ban or mute.***
+* Usually all genres are allowed, but sometimes xQc will ask for example for "no weeb shit". Respect this or risk being skipped and banned. 
 
 ## Streamer Mode
 * When xQc is in the room, ***only songs from YouTube are allowed.***
@@ -50,9 +48,9 @@ Enjoy your stay!
 
 
 
-## _Staff Info_
-* <del> Yes, the staff will abuse their powers.</del>
-* Staff is <del>usually</del> ***always*** fair.
+## _Skips_
+* You are not entitled to getting a refund if you get skipped. 
+* You are not entitled to a refund if you get skipped due to failing to follow the rules.
 
 
  
@@ -67,14 +65,12 @@ This rule exists because people may forget their client was running and keep aut
 
 If you accidentally disconnect from the room and lose your spot, you can use the `!dc` command and the bot will try and add you back.
 
-You can stay disconnected for an hour. However, if your spot comes up when you're disconnected, you will lose your spot.
 
-- If you **leave** the queue, you will <del>most likely</del> lose your spot permanently. This does not include **disconnecting**, which is a whole different thing.
+- If you **leave** the queue, you will lose your spot permanently. This does not include **disconnecting**, which is a whole different thing.
  
 ## _What is DJ History?_
 
 - DJ History is a list of last played songs.
-
 - Do not play songs that are in the DJ History.
 - Even if a song is not in the History, try not to overplay.
 
