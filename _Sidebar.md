@@ -13,8 +13,6 @@
 
 ###### ⮟ Important Information
 
-   - [Staff Info](#staff-info)
-
    - [AFK Rules](#afk-rules)
 
    - [Disconnecting and Losing your Spot](#disconnecting-and-losing-your-spot)
