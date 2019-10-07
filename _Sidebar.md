@@ -22,5 +22,3 @@
    - [How can I DJ?](#how-can-i-dj)
 
    - [RCS Extension](#rcs-extension)
-
-   - [Bot Commands](#bot-commands)
