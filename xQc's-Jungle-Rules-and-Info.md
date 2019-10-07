@@ -47,13 +47,6 @@ Enjoy your stay!
 # Important Information
 
 
-
-## _Skips_
-* You are not entitled to getting a refund if you get skipped. 
-* You are not entitled to a refund if you get skipped due to failing to follow the rules.
-
-
- 
 ## _AFK Rules_
 
 If you want to play a song, you are required to show that you're active at least **once in 3 hours** by typing anything in chat.
