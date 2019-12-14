@@ -2,14 +2,14 @@
 * Use common sense, it's actually not that hard.
 * No racism or hate-speech etc.
 * Do not use any slurs that are a bannable offense according to Twitch's TOS. (Not even any "soft" versions of them. This is bannable also on Plug.DJ)
-* No promotion.
 * Keep all religious/political views to yourself.
+* Do not spam the vote button as this clutters some RCS users' chat.
+* No promotion.
 * Do not spam.
 * Be respectful/civil to others. Take arguments to DMs, not the plug.dj chat.
 * Everyone has their own taste in music. You can express your opinion, but try not to do this in a hateful way.
-* Don't ask for mods/DJs to skip. If you don't like the song you can press meh.
+* Don't ask for mods/DJs to skip. If you don't like the song you can press meh and type /automute add, which will mute the song automatically when you have [RCS](https://rcs.radiant.dj/).
 * Avoid unnecessarily tagging users.
-* Do not spam the vote button as this clutters some RCS users' chat.
 
 ## Songs
 * No racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
@@ -17,15 +17,16 @@
 * No overly bassboosted music, Very high decibel hardstyle or other electronic stuff that doesn't really qualify as music (judgement at discretion of mods, feel free to ask whether your song is allowed)
 * No troll songs.
 * Nothing NSFW which would bring trouble if shown on stream.
-* Time limit is _around 6 minutes_ **on stream.** Absolute limit is *10 minutes.* However, if your song is longer than 6 minutes, the staff might skip your song.
+* JoJo songs will likely get skipped on-stream and there is a risk of being temp-banned.
+* Time limit is _around 6 minutes_ **on stream.** Absolute limit is *9:59 minutes.* However, if your song is longer than 6 minutes, the staff might skip your song.
 * Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) on-stream, after xQc has been live for 3 hours. Otherwise you'll be automatically skipped.
 * Do not queue "The Killers - Enterlude and Exitlude", "Station Earth - Cold Green Eyes" or "San Holo - Light" as they are reserved for the stream ending. These will get automatically skipped.
-* Usually all genres are allowed, but sometimes xQc will ask for example for "no weeb shit". Respect this or risk being skipped and banned. 
+* Usually all genres are allowed, but sometimes xQc will skip weeb songs and eventually temp-ban for it. He could also ask for example for "no weeb shit". Respect this or risk being perma-banned.
 
 ## Streamer Mode
-* When xQc is in the room, ***only songs from YouTube are allowed.***
-* Your song needs to have at least ***10K*** views or be on the ***whitelist.*** Otherwise it will be automatically skipped.
-* To check if a song is whitelisted, use ***"!check (link)".*** Make sure that the link doesn't have a ***timestamp*** or that it's not a ***playlist link.*** Otherwise it won't work.
+* When xQc is in the room, streamer mode will be enabled. 
+* ***only songs from YouTube are allowed.*** and your song needs to have at least ***10K*** views or be on the ***whitelist.*** Otherwise it will be automatically skipped.
+* To check if a song is whitelisted, use ***"!check (link)".*** or ***"!secretcheck (link)".*** Make sure that the link doesn't have a ***timestamp*** or that it's not a ***playlist link.*** Otherwise it won't work.
   - Example:
     - **[✔]** https://www.youtube.com/watch?v=dQw4w9WgXcQ
     - **[✔]** https://youtu.be/dQw4w9WgXcQ
@@ -68,6 +69,8 @@ If you accidentally disconnect from the room and lose your spot, you can use the
 - Even if a song is not in the History, try not to overplay.
 
 - By Installing the [RCS Extension](https://git.io/fN5eb#rcs-extension), you will be notified when your song is in the DJ History and you can avoid getting skipped.
+
+- The History-skip is adjustable by mods. It is usually either 665 or 420 songs. Feel free to ask.
  
 ## _How can I DJ?_
 
