@@ -18,15 +18,19 @@
 * No troll songs.
 * Nothing NSFW which would bring trouble if shown on stream.
 * JoJo songs will likely get skipped on-stream and there is a risk of being temp-banned.
-* Time limit is _around 6 minutes_ **on stream.** Absolute limit is *9:59 minutes.* However, if your song is longer than 6 minutes, the staff might skip your song.
-* Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) on-stream, after xQc has been live for 3 hours. Otherwise you'll be automatically skipped.
+* Time limit is _around 6 minutes_ **on stream.** Absolute limit is *9:59 minutes(Bot will auto-skip at 10:00).* However, if your song is longer than 6 minutes, the staff might skip your song.
 * Do not queue "The Killers - Enterlude and Exitlude", "Station Earth - Cold Green Eyes" or "San Holo - Light" as they are reserved for the stream ending. These will get automatically skipped.
 * Usually all genres are allowed, but sometimes xQc will skip weeb songs and eventually temp-ban for it. He could also ask for example for "no weeb shit". Respect this or risk being perma-banned.
 
+## Song History
+* The history-skip limit(usually around 400-700) is set by mods and can vary. With ***!check <song name>*** and ***!secretcheck <song name>*** you can check when your song was played last time. Make sure that the link doesn't have a ***timestamp*** or that it's not a ***playlist link.*** Otherwise it won't work.
+*If your song gets skipped for being in the history, you will get ***"refunded"*** and moved back to #5. However if you try to play your song twice in a row you will get skipped without refund.
+* Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) on-stream, after xQc has been live for 3 hours. Otherwise you'll be automatically skipped.
+
 ## Streamer Mode
 * When xQc is in the room, streamer mode will be enabled. 
-* ***Only songs from YouTube are allowed*** and your song needs to have at least ***10K*** views or be on the ***whitelist.*** Otherwise it will be automatically skipped.
-* To check if a song is whitelisted, use ***"!check (link)"*** or ***"!secretcheck (link)".*** Make sure that the link doesn't have a ***timestamp*** or that it's not a ***playlist link.*** Otherwise it won't work.
+* ***Only songs from YouTube are allowed*** and your song needs to have at least ***10K*** views or be on the ***whitelist.*** Otherwise it will be automatically skipped without refund.
+* To check if a song is whitelisted, you can also use the ***"!check / !secretcheck"*** commands.
 * You can always tag a mod if you want a song to be whitelisted.
   - Example:
     - **[✔]** https://www.youtube.com/watch?v=dQw4w9WgXcQ
