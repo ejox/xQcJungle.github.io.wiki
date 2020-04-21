@@ -24,7 +24,7 @@
 
 ## Song History
 * The history-skip limit (usually around 400-700 songs) is set by mods and can vary. If your song is within that time you will get ***skipped***.
-* Getting skipped for this reason will grant you a ***refunded*** and you will move back to #5. However if you try to play your song twice in a row you will get skipped without refund.
+* Getting skipped for this reason will grant you a ***refunde*** and you will move back to #5. However if you try to play your song twice in a row you will get skipped without refund.
 * With ***!check <song name>*** and ***!secretcheck <song name>*** you can check when your song was played last time. Make sure that the link doesn't have a ***timestamp*** or that it's not a ***playlist link.*** Otherwise it won't work.
 * Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) on-stream, after xQc has been live for 3 hours. Otherwise you'll be automatically skipped.
 
