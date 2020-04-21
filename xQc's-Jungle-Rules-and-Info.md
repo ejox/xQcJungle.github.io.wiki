@@ -28,8 +28,9 @@
 * Do not play songs that are in the [DJ History](https://git.io/fN5eb#what-is-dj-history) on-stream, after xQc has been live for 3 hours. Otherwise you'll be automatically skipped.
 
 ## Streamer Mode
-* When xQc is in the room, streamer mode will be enabled. 
-* ***Only songs from YouTube are allowed*** and your song needs to have at least ***10K*** views or be on the ***whitelist.*** Otherwise it will be automatically skipped without refund.
+* When xQc is in the room, streamer mode will be enabled. This means:
+* History-skip will be turned ***off*** completely for ***3 Hours*** starting at the time he joins.
+* ***Only songs from YouTube are allowed, no SoundCloud*** and your song needs to have at least ***10K*** views or be on the ***whitelist.*** Otherwise it will be automatically skipped without refund.
 * To check if a song is whitelisted, you can also use the ***"!check / !secretcheck"*** commands.
 * You can always tag a mod if you want a song to be whitelisted.
   - Example:
