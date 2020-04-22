@@ -30,7 +30,7 @@
 
 ## Streamer Mode
 * When xQc is in the room, streamer mode will be enabled. This means:
-* History-skip will be turned ***off*** completely for ***3 Hours*** starting at the time he joins. After that time it will be set to ***50*** until he leaves, after that it changes back to normal.
+* History-skip will be turned ***off*** completely for ***3 Hours*** starting at the time he joins. After that time it will be set to ***50*** until he leaves. Then it will be back to normal.
 * ***Only songs from YouTube are allowed, no SoundCloud*** and your song needs to have at least ***10K*** views or be on the ***whitelist.*** Otherwise it will be automatically skipped without refund.
 * To check if a song is whitelisted, you can also use the ***"!check / !secretcheck"*** commands.
 * You can always tag a mod if you want a song to be whitelisted.
