@@ -10,7 +10,7 @@
 * Everyone has their own taste in music. You can express your opinion, but try not to do this in a hateful way.
 * Don't ask for mods/DJs to skip. If you don't like the song you can press meh and type /automute add, which will mute the song automatically when you have [RCS](https://rcs.radiant.dj/).
 * Avoid unnecessarily tagging users.
-* Do not advertise yourself *** in the chat *** (Discord, twitter, insta etc). Continuous self-promotion might result in a ban.
+* Do not advertise yourself ***in the chat*** (Discord, twitter, insta etc). Continuous self-promotion might result in a ban.
 Playing your own song or a song you are part of is fine.
 
 ## Songs
