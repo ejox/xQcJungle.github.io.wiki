@@ -15,7 +15,7 @@
 ## Songs
 * Be careful when you get into the queue while being ***AFK***, if xqc joins and you play a song he doesn't like (weeb songs for example) you run the risk of getting ***perma-banned***.
 * No racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
-* ***!check / !secretcheck*** Your song to make sure if it is available for most people***(at least 180 countries) off-stream***.
+* ***!check / !secretcheck*** Your song to make sure if it is available for most people ***(at least 180 countries) off-stream***.
 * No Earrape.
 * No overly bassboosted music, Very high decibel hardstyle or other electronic stuff that doesn't really qualify as music (judgement at discretion of mods, feel free to ask whether your song is allowed)
 * No troll songs.
