@@ -4,7 +4,7 @@
 * Do not use any slurs that are a bannable offense according to Twitch's TOS. (Not even any "soft" versions of them. This is bannable also on Plug.DJ)
 * Keep all religious/political views to yourself.
 * Do not spam the vote button as this clutters some RCS users' chat.
-* Do not advertise yourself ***in the chat*** (Discord, twitter, insta etc). Continuous self-promotion might result in a ban. Playing your own song or a song you are part of is fine.
+* Do not advertise yourself ***in the chat*** (Discord servers, twitter, insta etc). Continuous self-promotion might result in a ban. Playing your own song or a song you are part of is fine.
 * Do not spam.
 * Be respectful/civil to others. Take arguments to DMs, not the plug.dj chat.
 * Everyone has their own taste in music. You can express your opinion, but try not to do this in a hateful way.
