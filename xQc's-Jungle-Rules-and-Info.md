@@ -13,6 +13,7 @@
 
 
 ## Songs
+* Usually all genres are allowed, but please respect the following.
 * Be careful when you get into the queue while being ***AFK***, if xqc joins and you play a song he doesn't like (weeb songs for example) you run the risk of getting ***perma-banned***.
 * No racism, hate-speech or anything else that is against Twitch's [TOS.](https://www.twitch.tv/p/legal/terms-of-service/)
 * ***!check / !secretcheck*** Your song to make sure if it is available for most people ***(at least 180 countries) off-stream***.
@@ -23,7 +24,7 @@
 * JoJo songs will likely get skipped on-stream and there is a risk of being temp-banned.
 * Time limit is _around 6 minutes_ **on stream.** Absolute limit is *9:59 minutes(Bot will auto-skip at 10:00).* However, if your song is longer than 6 minutes, the staff might skip your song.
 * Do not queue "The Killers - Enterlude and Exitlude", "Station Earth - Cold Green Eyes" or "San Holo - Light" as they are reserved for the stream ending. These will get automatically skipped.
-* Usually all genres are allowed, but sometimes xQc will skip weeb songs and eventually temp-ban for it. He could also ask for example for "no weeb shit". Respect this or risk being perma-banned.
+
 
 ## Song History
 * The history-skip limit (usually around 400-700 songs) is set by mods and can vary. If your song is within that time you will get ***skipped***.
