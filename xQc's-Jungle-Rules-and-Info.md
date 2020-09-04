@@ -1,6 +1,7 @@
 ## Chat
 * Use common sense, it's actually not that hard.
 * No racism or hate-speech etc.
+* No NSFW Pictures, links or anything relatable to it.
 * Do not use any slurs that are a bannable offense according to Twitch's TOS. (Not even any "soft" versions of them. This is bannable also on Plug.DJ)
 * Keep all religious/political views to yourself.
 * Do not spam the vote button as this clutters some RCS users' chat.
