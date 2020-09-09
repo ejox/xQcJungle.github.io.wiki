@@ -9,7 +9,7 @@
 * Do not spam.
 * Be respectful/civil to others. Take arguments to DMs, not the plug.dj chat.
 * Everyone has their own taste in music. You can express your opinion, but try not to do this in a hateful way.
-* Don't ask for mods/DJs to skip. If you don't like the song you can press meh and type /automute add, which will mute the song automatically when you have [RCS](https://rcs.radiant.dj/).
+* Don't ask for mods/DJs to skip. If you don't like the song you can press meh. Additionally, you can type /automute add, which will automatically mute the song the next time it plays as long as you have [RCS](https://rcs.radiant.dj/) installed.
 * Avoid unnecessarily tagging users.
 
 
